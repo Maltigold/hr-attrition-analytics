@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR Attrition Analytics | Temitope Abisola</title>
+<meta name="description" content="Interactive HR attrition dashboard and explainable risk model on the IBM HR Analytics dataset.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+<style>
+  :root { --bg:#070B16; --panel:#0E1528; --stroke:rgba(255,255,255,.09); --text:#EEF2FF; --muted:#9AA6C3; --blue:#4F6FFF; --cyan:#22D3EE; --red:#FB7185; --amber:#F5B14C; }
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 Inter, system-ui, sans-serif; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 24px clamp(14px, 3vw, 32px) 40px; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+  h1 { margin: 0; font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.02em; }
+  .sub { color: var(--muted); margin-top: 4px; }
+  a { color: var(--cyan); text-decoration: none; font-weight: 500; }
+  .findings { background: linear-gradient(135deg, rgba(251,113,133,.14), rgba(79,111,255,.08)); border: 1px solid rgba(251,113,133,.3); border-radius: 16px; padding: 16px 20px; margin-bottom: 16px; }
+  .findings h2 { margin: 0 0 6px; font-size: 1rem; }
+  .findings ul { margin: 0; padding-left: 18px; color: #D5DCF5; }
+  .findings li { margin: 3px 0; }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; padding: 14px; background: var(--panel); border: 1px solid var(--stroke); border-radius: 16px; margin-bottom: 16px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--muted); font-weight: 500; }
+  select, button { font: inherit; color: var(--text); background: #16203B; border: 1px solid var(--stroke); border-radius: 10px; padding: 8px 12px; min-height: 40px; }
+  select { min-width: 170px; }
+  button { cursor: pointer; background: transparent; }
+  button:hover { border-color: var(--cyan); }
+  :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+  .kpis { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 12px; margin-bottom: 16px; }
+  .kpi { background: var(--panel); border: 1px solid var(--stroke); border-radius: 16px; padding: 16px 18px; }
+  .kpi span { color: var(--muted); font-size: 13px; }
+  .kpi strong { display: block; font-size: 1.7rem; font-weight: 700; letter-spacing: -.02em; white-space: nowrap; }
+  .kpi small { color: var(--muted); font-size: 12.5px; }
+  .grid { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--stroke); border-radius: 16px; padding: 16px 16px 8px; }
+  .card h2 { margin: 0 0 2px; font-size: 1rem; }
+  .card p { margin: 0; color: var(--muted); font-size: 13px; }
+  .chart { height: 320px; }
+  .w12 { grid-column: span 12; } .w8 { grid-column: span 8; } .w6 { grid-column: span 6; } .w4 { grid-column: span 4; } .w7 { grid-column: span 7; } .w5 { grid-column: span 5; }
+  .note { color: var(--muted); font-size: 13px; margin-top: 18px; }
+  @media (max-width: 1000px) { .kpis { grid-template-columns: repeat(3, minmax(0,1fr)); } .w8,.w6,.w4,.w7,.w5 { grid-column: span 12; } }
+  @media (max-width: 560px) { .kpis { grid-template-columns: repeat(2, minmax(0,1fr)); } .kpi strong { font-size: 1.35rem; } select { min-width: 0; width: 100%; } .filters label { flex: 1 1 45%; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>HR Attrition Analytics</h1>
+      <div class="sub">Why do employees leave, and who is most at risk? 1,470 employees, IBM HR Analytics dataset.</div>
+    </div>
+    <a href="https://github.com/Maltigold/hr-attrition-analytics">View the code on GitHub</a>
+  </header>
+
+  <section class="findings" aria-label="Key findings">
+    <h2>Key findings</h2>
+    <ul>
+      <li>Overtime is the biggest driver: 31% of staff who work overtime leave, against 10% of those who don't.</li>
+      <li>The first year is the danger zone: 35% of people with a year or less at the company leave.</li>
+      <li>Sales Representatives (40%), Lab Technicians (24%) and HR staff (23%) leave far more often than the 16% average.</li>
+      <li>The risk model's top 10% of flagged employees contains 41% of everyone who actually left.</li>
+    </ul>
+  </section>
+
+  <div class="filters" role="group" aria-label="Filters">
+    <label>Department<select id="f-dept"></select></label>
+    <label>Job role<select id="f-role"></select></label>
+    <label>Overtime<select id="f-ot"></select></label>
+    <button id="reset" type="button">Reset filters</button>
+  </div>
+
+  <div class="kpis" aria-live="polite">
+    <div class="kpi"><span>Headcount</span><strong id="k-head">–</strong><small>employees in view</small></div>
+    <div class="kpi"><span>Left the company</span><strong id="k-left">–</strong><small id="k-left-s"></small></div>
+    <div class="kpi"><span>Attrition rate</span><strong id="k-rate">–</strong><small id="k-rate-s"></small></div>
+    <div class="kpi"><span>Median pay, leavers vs stayers</span><strong id="k-pay">–</strong><small>monthly income</small></div>
+    <div class="kpi"><span>Current staff at high risk</span><strong id="k-risk">–</strong><small>risk score 0.7 or above</small></div>
+  </div>
+
+  <div class="grid">
+    <div class="card w7"><h2>Attrition rate by job role</h2><p>Red is above the company average.</p><div id="c-role" class="chart" style="height:360px"></div></div>
+    <div class="card w5"><h2>Overtime and business travel</h2><p>Share of employees who left.</p><div id="c-ot" class="chart" style="height:360px"></div></div>
+    <div class="card w6"><h2>Attrition by time at the company</h2><p>New joiners are the most likely to leave.</p><div id="c-ten" class="chart"></div></div>
+    <div class="card w6"><h2>Attrition by monthly income</h2><p>Lower-paid staff leave about three times as often.</p><div id="c-inc" class="chart"></div></div>
+    <div class="card w6"><h2>Satisfaction scores</h2><p>Attrition rate at each score (1 = low, 4 = high).</p><div id="c-sat" class="chart"></div></div>
+    <div class="card w6"><h2>Current staff by risk level</h2><p>Out-of-fold model scores for employees who have not left.</p><div id="c-risk" class="chart"></div></div>
+    <div class="card w12"><h2>What drives attrition (risk model)</h2><p>Odds ratios from the logistic regression model; above 1 means more likely to leave. Numeric factors are per standard deviation.</p><div id="c-odds" class="chart" style="height:420px"></div></div>
+  </div>
+
+  <p class="note">The risk model deliberately excludes age, gender and marital status, which are protected characteristics, so it cannot flag people for who they are. Model: <span id="m-name"></span>, cross-validated ROC-AUC <span id="m-auc"></span>. Data: IBM HR Analytics Employee Attrition dataset (fictional employees created by IBM data scientists). Built by <a href="https://maltigold.github.io/Portfolio/">Temitope Abisola</a>.</p>
+</div>
+
+<script>
+{
+  const DATA = /*__DATA__*/null;
+  const D = DATA.dims;
+  // row: [dept, role, ot, travel, tenure, income, ageband, jobSat, envSat, wlb, left, risk, monthlyIncome, years]
+  const rows = DATA.rows;
+  const all = rows.reduce((a, r) => a + r[10], 0) / rows.length;
+
+  const fill = (id, opts) => { document.getElementById(id).innerHTML = '<option value="">All</option>' + opts.map((o, i) => `<option value="${i}">${o}</option>`).join(''); };
+  fill('f-dept', D.Department); fill('f-role', D.JobRole); fill('f-ot', D.OverTime);
+  const sel = id => document.getElementById(id).value;
+  const pct = v => (v * 100).toFixed(1) + '%';
+  const median = a => { if (!a.length) return 0; const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+
+  const base = { paper_bgcolor: 'rgba(0,0,0,0)', plot_bgcolor: 'rgba(0,0,0,0)', font: { family: 'Inter, sans-serif', color: '#C9D1EA', size: 12 },
+    margin: { l: 56, r: 16, t: 12, b: 44 }, xaxis: { gridcolor: 'rgba(255,255,255,.06)' }, yaxis: { type: 'linear', gridcolor: 'rgba(255,255,255,.06)', tickformat: '.0%', rangemode: 'tozero' },
+    hoverlabel: { bgcolor: '#16203B', bordercolor: '#22D3EE', font: { color: '#EEF2FF' } }, showlegend: false };
+  const cfg = { displayModeBar: false, responsive: true };
+
+  function rateBy(rs, idx, labels) {
+    const g = labels.map(() => [0, 0]);
+    for (const r of rs) { g[r[idx]][0] += r[10]; g[r[idx]][1]++; }
+    return labels.map((l, i) => ({ label: l, rate: g[i][1] ? g[i][0] / g[i][1] : null, n: g[i][1] }));
+  }
+  const bar = (data, opts = {}) => ({ type: 'bar', x: data.map(d => d.label), y: data.map(d => d.rate), customdata: data.map(d => d.n),
+    marker: { color: data.map(d => d.rate > all ? '#FB7185' : '#4F6FFF') }, text: data.map(d => d.n ? pct(d.rate) : 'none'), textposition: 'outside', cliponaxis: false,
+    hovertemplate: '%{x}<br>Attrition %{y:.1%}<br>%{customdata} employees<extra></extra>', ...opts });
+
+  function render() {
+    const dp = sel('f-dept'), rl = sel('f-role'), ot = sel('f-ot');
+    const rs = rows.filter(r => (dp === '' || r[0] == dp) && (rl === '' || r[1] == rl) && (ot === '' || r[2] == ot));
+    const left = rs.filter(r => r[10]), stay = rs.filter(r => !r[10]);
+    const rate = rs.length ? left.length / rs.length : 0;
+    document.getElementById('k-head').textContent = rs.length.toLocaleString();
+    document.getElementById('k-left').textContent = left.length.toLocaleString();
+    document.getElementById('k-left-s').textContent = 'employees';
+    document.getElementById('k-rate').textContent = pct(rate);
+    const diff = (rate - all) * 100;
+    const rs_s = document.getElementById('k-rate-s');
+    rs_s.textContent = rs.length === rows.length ? 'company average' : `${diff >= 0 ? '+' : '−'}${Math.abs(diff).toFixed(1)} pts vs company`;
+    rs_s.style.color = rs.length === rows.length ? '' : diff > 0 ? '#FB7185' : '#34D399';
+    document.getElementById('k-pay').textContent = `$${(median(left.map(r => r[12])) / 1000).toFixed(1)}k vs $${(median(stay.map(r => r[12])) / 1000).toFixed(1)}k`;
+    document.getElementById('k-risk').textContent = stay.filter(r => r[11] >= 0.7).length.toLocaleString();
+
+    const roles = rateBy(rs, 1, D.JobRole).filter(d => d.n).sort((a, b) => a.rate - b.rate);
+    Plotly.react('c-role', [{ type: 'bar', orientation: 'h', y: roles.map(d => d.label), x: roles.map(d => d.rate), customdata: roles.map(d => d.n),
+      marker: { color: roles.map(d => d.rate > all ? '#FB7185' : '#4F6FFF') }, text: roles.map(d => pct(d.rate)), textposition: 'outside', cliponaxis: false,
+      hovertemplate: '%{y}<br>Attrition %{x:.1%}<br>%{customdata} employees<extra></extra>' }],
+      { ...base, margin: { ...base.margin, l: 10, r: 50 }, xaxis: { ...base.xaxis, type: 'linear', tickformat: '.0%', rangemode: 'tozero' }, yaxis: { gridcolor: 'rgba(0,0,0,0)', automargin: true, ticksuffix: '  ' },
+        shapes: [{ type: 'line', x0: all, x1: all, yref: 'paper', y0: 0, y1: 1, line: { color: '#9AA6C3', dash: 'dot', width: 1 } }] }, cfg);
+
+    const otd = rateBy(rs, 2, D.OverTime).map(d => ({ ...d, label: d.label === 'Yes' ? 'Overtime' : 'No overtime' }));
+    const travelOrder = ['Non-Travel', 'Travel_Rarely', 'Travel_Frequently'];
+    const tr = rateBy(rs, 3, D.BusinessTravel).sort((a, b) => travelOrder.indexOf(a.label) - travelOrder.indexOf(b.label))
+      .map(d => ({ ...d, label: { 'Non-Travel': 'No travel', 'Travel_Rarely': 'Rare travel', 'Travel_Frequently': 'Frequent travel' }[d.label] }));
+    Plotly.react('c-ot', [bar([...otd, ...tr])], { ...base, xaxis: { ...base.xaxis, tickangle: 0, automargin: true } }, cfg);
+
+    const tenOrder = ['≤1 yr', '2 yrs', '3–5 yrs', '6–10 yrs', '10+ yrs'];
+    Plotly.react('c-ten', [bar(rateBy(rs, 4, D.Tenure).sort((a, b) => tenOrder.indexOf(a.label) - tenOrder.indexOf(b.label)))], { ...base }, cfg);
+    const incOrder = ['<$3k', '$3–5k', '$5–10k', '$10k+'];
+    Plotly.react('c-inc', [bar(rateBy(rs, 5, D.Income).sort((a, b) => incOrder.indexOf(a.label) - incOrder.indexOf(b.label)))], { ...base }, cfg);
+
+    const sat = [['Job satisfaction', 7, '#4F6FFF'], ['Environment satisfaction', 8, '#22D3EE'], ['Work-life balance', 9, '#F5B14C']].map(([name, idx, color]) => {
+      const g = [1, 2, 3, 4].map(() => [0, 0]);
+      for (const r of rs) { g[r[idx] - 1][0] += r[10]; g[r[idx] - 1][1]++; }
+      return { type: 'bar', name, x: ['1 Low', '2', '3', '4 High'], y: g.map(x => x[1] ? x[0] / x[1] : null), marker: { color }, hovertemplate: name + ' %{x}<br>Attrition %{y:.1%}<extra></extra>' };
+    });
+    Plotly.react('c-sat', sat, { ...base, barmode: 'group', showlegend: true, legend: { orientation: 'h', y: 1.15, x: 0 } }, cfg);
+
+    const bands = [['Low (<0.4)', 0, .4, '#34D399'], ['Medium (0.4–0.7)', .4, .7, '#F5B14C'], ['High (0.7+)', .7, 1.01, '#FB7185']];
+    Plotly.react('c-risk', bands.map(([name, lo, hi, color]) => ({ type: 'bar', name, x: D.Department, marker: { color },
+      y: D.Department.map((_, i) => stay.filter(r => r[0] === i && r[11] >= lo && r[11] < hi).length), hovertemplate: '%{x}<br>' + name + ': %{y} people<extra></extra>' })),
+      { ...base, barmode: 'stack', showlegend: true, legend: { orientation: 'h', y: 1.15, x: 0 }, yaxis: { ...base.yaxis, tickformat: ',d' } }, cfg);
+  }
+
+  // static: model drivers
+  const od = Object.entries(DATA.odds).sort((a, b) => a[1] - b[1]);
+  Plotly.newPlot('c-odds', [{ type: 'bar', orientation: 'h', y: od.map(d => d[0]), x: od.map(d => d[1] - 1), base: 1,
+    marker: { color: od.map(d => d[1] > 1 ? '#FB7185' : '#4F6FFF') }, text: od.map(d => d[1].toFixed(2) + '×'), textposition: 'outside', cliponaxis: false,
+    hovertemplate: '%{y}<br>odds ratio %{text}<extra></extra>' }],
+    { ...base, margin: { ...base.margin, l: 260, r: 50 }, xaxis: { ...base.xaxis, type: 'log', title: { text: 'odds ratio (log scale)' } }, yaxis: { gridcolor: 'rgba(0,0,0,0)' },
+      shapes: [{ type: 'line', x0: 1, x1: 1, yref: 'paper', y0: 0, y1: 1, line: { color: '#9AA6C3', width: 1 } }] }, cfg);
+  document.getElementById('m-name').textContent = DATA.model.chosen_model.toLowerCase();
+  document.getElementById('m-auc').textContent = DATA.model.cv_results[DATA.model.chosen_model].roc_auc.toFixed(3);
+
+  for (const id of ['f-dept', 'f-role', 'f-ot']) document.getElementById(id).addEventListener('change', render);
+  document.getElementById('reset').addEventListener('click', () => { for (const id of ['f-dept', 'f-role', 'f-ot']) document.getElementById(id).value = ''; render(); });
+  render();
+}
+</script>
+</body>
+</html>

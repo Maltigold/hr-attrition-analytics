@@ -1,0 +1,75 @@
+{
+  "chosen_model": "Logistic regression",
+  "cv_results": {
+    "Logistic regression": {
+      "roc_auc": 0.8198,
+      "pr_auc": 0.5839
+    },
+    "Gradient boosting": {
+      "roc_auc": 0.8041,
+      "pr_auc": 0.5554
+    }
+  },
+  "top_decile_capture": 0.4135,
+  "top_decile_lift": 4.14,
+  "odds_ratios": {
+    "JobRole_Research Director": 0.572,
+    "StockOptionLevel": 0.667,
+    "EducationField_Life Sciences": 0.68,
+    "EnvironmentSatisfaction": 0.68,
+    "Department_Research & Development": 0.695,
+    "TotalWorkingYears": 0.7,
+    "Department_Sales": 1.431,
+    "EducationField_Technical Degree": 1.682,
+    "YearsSinceLastPromotion": 1.781,
+    "BusinessTravel_Travel_Rarely": 1.849,
+    "JobRole_Sales Representative": 2.063,
+    "JobRole_Laboratory Technician": 2.604,
+    "BusinessTravel_Travel_Frequently": 3.362,
+    "OverTime_Yes": 4.541
+  },
+  "excluded_for_fairness": [
+    "Age",
+    "Gender",
+    "MaritalStatus"
+  ],
+  "descriptive": {
+    "overall_rate": 0.1612,
+    "headcount": 1470,
+    "leavers": 237,
+    "overtime": {
+      "No": 0.1044,
+      "Yes": 0.3053
+    },
+    "job_role": {
+      "Healthcare Representative": 0.0687,
+      "Human Resources": 0.2308,
+      "Laboratory Technician": 0.2394,
+      "Manager": 0.049,
+      "Manufacturing Director": 0.069,
+      "Research Director": 0.025,
+      "Research Scientist": 0.161,
+      "Sales Executive": 0.1748,
+      "Sales Representative": 0.3976
+    },
+    "tenure": {
+      "\u22641 yr": 0.3488,
+      "2 yrs": 0.2126,
+      "3\u20135 yrs": 0.1382,
+      "6\u201310 yrs": 0.1228,
+      "10+ yrs": 0.0813
+    },
+    "income": {
+      "<$3k": 0.2861,
+      "$3\u20135k": 0.1412,
+      "$5\u201310k": 0.1114,
+      "$10k+": 0.089
+    },
+    "stock": {
+      "0": 0.2441,
+      "1": 0.094,
+      "2": 0.0759,
+      "3": 0.1765
+    }
+  }
+}
