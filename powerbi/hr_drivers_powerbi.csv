@@ -1,0 +1,15 @@
+Factor,Odds Ratio,Effect
+Role: Research Director,0.572,Lowers risk
+Stock option level,0.667,Lowers risk
+Education: Life Sciences,0.68,Lowers risk
+Environment satisfaction,0.68,Lowers risk
+Department: Research & Development,0.695,Lowers risk
+Total working years,0.7,Lowers risk
+Department: Sales,1.431,Raises risk
+Education: Technical Degree,1.682,Raises risk
+Years since last promotion,1.781,Raises risk
+Travels rarely,1.849,Raises risk
+Role: Sales Representative,2.063,Raises risk
+Role: Laboratory Technician,2.604,Raises risk
+Travels frequently,3.362,Raises risk
+Works overtime,4.541,Raises risk

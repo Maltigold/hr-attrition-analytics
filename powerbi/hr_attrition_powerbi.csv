@@ -1,0 +1,1471 @@
+EmployeeNumber,Department,JobRole,OverTime,Travel,Tenure Band,Income Band,JobSatisfaction,EnvironmentSatisfaction,WorkLifeBalance,MonthlyIncome,YearsAtCompany,Attrition,Left,RiskScore,Risk Band
+1,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,1,5993,6,Yes,1,0.8609117768640913,High
+2,Research & Development,Research Scientist,No,Frequent travel,4. 6-10 yrs,3. $5-10k,2,3,3,5130,10,No,0,0.1121823382462479,Low
+4,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,3,2090,0,Yes,1,0.837719695754791,High
+5,Research & Development,Research Scientist,Yes,Frequent travel,4. 6-10 yrs,1. Under $3k,3,4,3,2909,8,No,0,0.5538283590224161,Medium
+7,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,2. $3-5k,2,1,3,3468,2,No,0,0.5395498704294033,Medium
+8,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,2. $3-5k,4,4,2,3068,7,No,0,0.3231548464582148,Low
+10,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,1,3,2,2670,1,No,0,0.5629909716013518,Medium
+11,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,3,2693,1,No,0,0.3074672436153065,Low
+12,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,4,3,9526,9,No,0,0.234894826614387,Low
+13,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,2,5237,7,No,0,0.3042131716160688,Low
+14,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,1,3,2426,5,No,0,0.2367520378559165,Low
+15,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,3,4,3,4193,9,No,0,0.3641649091391333,Low
+16,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,1,2,2911,5,No,0,0.5702832204209379,Medium
+18,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,1. Under $3k,4,2,3,2661,2,No,0,0.3856779397568541,Low
+19,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,3,3,3,2028,4,Yes,1,0.8944173397897324,High
+20,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,2,3,9980,10,No,0,0.170386858582785,Low
+21,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,2,1,2,3298,6,No,0,0.358090449721812,Low
+22,Research & Development,Laboratory Technician,Yes,No travel,1. Up to 1 yr,1. Under $3k,4,4,2,2935,1,No,0,0.4398644617924344,Medium
+23,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,4,1,3,15427,25,No,0,0.1081262827445256,Low
+24,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,4,4,3,3944,3,No,0,0.475405564961387,Medium
+26,Research & Development,Manufacturing Director,No,No travel,3. 3-5 yrs,2. $3-5k,3,1,2,4011,4,No,0,0.0691387687853104,Low
+27,Sales,Sales Representative,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,3407,5,Yes,1,0.7447961695980579,High
+28,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,2,1,3,11994,12,No,0,0.060315238593722,Low
+30,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,3,3,1232,0,No,0,0.2046854231109403,Low
+31,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,2,3,2960,4,Yes,1,0.3782867499114258,Low
+32,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,3,2,19094,14,No,0,0.0111430136017973,Low
+33,Research & Development,Research Scientist,Yes,Frequent travel,4. 6-10 yrs,2. $3-5k,1,2,3,3919,10,Yes,1,0.9427899501158328,High
+35,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,3,3,6825,9,No,0,0.3518867133592666,Low
+36,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,4. $10k+,4,1,3,10248,22,No,0,0.0455664105879368,Low
+38,Sales,Manager,No,Rare travel,2. 2 yrs,4. $10k+,1,2,2,18947,2,No,0,0.4271360266221254,Medium
+39,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,3,3,2496,1,No,0,0.4157052817220756,Medium
+40,Research & Development,Healthcare Representative,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,4,4,6465,4,No,0,0.2479649105194581,Low
+41,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,4,3,2206,10,No,0,0.4085624302936488,Medium
+42,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,4,4,2086,1,Yes,1,0.1115022267431087,Low
+45,Research & Development,Research Scientist,Yes,Rare travel,2. 2 yrs,1. Under $3k,4,2,2,2293,2,Yes,1,0.6637099322037509,Medium
+46,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,4,2,2645,5,No,0,0.0369441173794121,Low
+47,Sales,Sales Representative,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,3,1,3,2683,3,Yes,1,0.9558208360009288,High
+49,Sales,Sales Representative,No,Rare travel,2. 2 yrs,1. Under $3k,4,4,3,2014,2,No,0,0.5421383422504373,Medium
+51,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,2. $3-5k,1,2,4,3419,1,No,0,0.7560161141035147,High
+52,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,3. $5-10k,1,3,3,5376,5,No,0,0.2438483704903792,Low
+53,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,3,3,1951,1,No,0,0.278347794817567,Low
+54,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,4,3,2341,1,No,0,0.2089250235782785,Low
+55,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,1,2,2293,1,Yes,1,0.9191220931809948,High
+56,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,4,3,8726,9,No,0,0.1362869600832807,Low
+57,Research & Development,Laboratory Technician,No,Frequent travel,5. 10+ yrs,2. $3-5k,4,3,3,4011,12,No,0,0.1770443951510171,Low
+58,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,3,2,3,19545,22,Yes,1,0.404181926433362,Medium
+60,Sales,Sales Executive,No,No travel,4. 6-10 yrs,2. $3-5k,3,2,3,4568,9,No,0,0.541272625412956,Medium
+61,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,2. $3-5k,2,2,3,3022,1,No,0,0.6550396280091013,Medium
+62,Sales,Sales Executive,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,4,1,3,5772,9,No,0,0.6070856943961179,Medium
+63,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,4,3,2269,1,No,0,0.1130493961626707,Low
+64,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,3,1,3,5381,1,Yes,1,0.7880097024429632,High
+65,Research & Development,Laboratory Technician,Yes,Rare travel,2. 2 yrs,2. $3-5k,3,3,2,3441,2,Yes,1,0.8967607480230936,High
+68,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,1,2,2,5454,4,No,0,0.872333825076867,High
+70,Research & Development,Healthcare Representative,Yes,No travel,3. 3-5 yrs,3. $5-10k,1,3,3,9884,4,No,0,0.5334822148875006,Medium
+72,Sales,Sales Executive,Yes,Rare travel,2. 2 yrs,2. $3-5k,4,3,2,4157,2,No,0,0.8319121947001777,High
+73,Research & Development,Research Director,Yes,Frequent travel,5. 10+ yrs,4. $10k+,4,1,3,13458,15,No,0,0.2278178212394806,Low
+74,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,1,2,2,9069,9,No,0,0.2752189113378971,Low
+75,Research & Development,Laboratory Technician,Yes,Rare travel,2. 2 yrs,2. $3-5k,1,3,3,4014,2,No,0,0.8637124824361151,High
+76,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,2,5915,7,No,0,0.0504874225207065,Low
+77,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,1,4,5993,7,No,0,0.08562708367483,Low
+78,Research & Development,Manufacturing Director,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,1,3,6162,9,No,0,0.4912602859067597,Medium
+79,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,1. Under $3k,4,4,3,2406,10,No,0,0.6751170662306923,Medium
+80,Research & Development,Research Director,Yes,Rare travel,5. 10+ yrs,4. $10k+,3,2,2,18740,27,No,0,0.792448237401493,High
+81,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,1,1,2,7637,21,No,0,0.415972183178881,Medium
+83,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,4. $10k+,3,3,3,10096,17,No,0,0.1521273232089017,Low
+84,Research & Development,Manager,Yes,Rare travel,3. 3-5 yrs,4. $10k+,3,4,3,14756,5,No,0,0.0564432766955262,Low
+85,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,3. $5-10k,2,2,3,6499,6,No,0,0.4147349575951004,Medium
+86,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,3. $5-10k,1,2,3,9724,1,No,0,0.1328577963037336,Low
+88,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,1. Under $3k,1,2,2,2194,3,No,0,0.5372249835869723,Medium
+90,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,2. $3-5k,3,4,2,3388,1,Yes,1,0.6274740184462384,Medium
+91,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,3. $5-10k,3,1,2,5473,4,No,0,0.7224389784024615,High
+94,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,3,3,2703,5,No,0,0.0677037989415074,Low
+95,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,3,3,2501,1,No,0,0.2880615871863943,Low
+96,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,2,3,6220,10,No,0,0.0345399499630751,Low
+97,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,2. $3-5k,4,2,3,3038,1,No,0,0.3906343594487323,Low
+98,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,2. $3-5k,4,3,3,4424,11,No,0,0.0497095661890987,Low
+100,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,2. $3-5k,1,3,3,4312,15,No,0,0.329092777574541,Low
+101,Research & Development,Research Director,Yes,Rare travel,1. Up to 1 yr,4. $10k+,1,4,4,13245,0,No,0,0.3143921961818191,Low
+102,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,3,1,4,13664,5,No,0,0.1909501171354149,Low
+103,Human Resources,Human Resources,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,2,2,3,5021,4,No,0,0.7103152743573218,High
+104,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,2,5126,10,No,0,0.4621426946974036,Medium
+105,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,2,3,2859,6,No,0,0.2000800194904508,Low
+106,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,4. $10k+,4,1,3,10239,1,No,0,0.0707936128162018,Low
+107,Research & Development,Research Scientist,Yes,No travel,5. 10+ yrs,3. $5-10k,4,2,3,5329,13,No,0,0.1003293235901896,Low
+110,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,1,3,4325,5,No,0,0.2220352838051814,Low
+112,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,2,7260,6,No,0,0.159264711650391,Low
+113,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,3,3,2322,0,No,0,0.7998500041187964,High
+116,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,4,3,2075,4,No,0,0.0785406709800385,Low
+117,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,2. $3-5k,4,3,3,4152,11,No,0,0.066213160308093,Low
+118,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,3,9619,9,Yes,1,0.1679567613754624,Low
+119,Research & Development,Healthcare Representative,No,Frequent travel,5. 10+ yrs,4. $10k+,2,3,2,13503,22,No,0,0.3453610749502273,Low
+120,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,1,5441,10,No,0,0.5757364738595182,Medium
+121,Sales,Sales Executive,Yes,Rare travel,5. 10+ yrs,3. $5-10k,2,3,2,5209,11,No,0,0.3394031501588878,Low
+124,Research & Development,Healthcare Representative,Yes,Frequent travel,4. 6-10 yrs,4. $10k+,1,3,2,10673,10,No,0,0.610578945225319,Medium
+125,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,3,2,3,5010,11,No,0,0.2750182221730881,Low
+126,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,3,1,1,13549,4,No,0,0.3892611169463155,Low
+128,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,1,2,4999,3,No,0,0.4923814067702447,Medium
+129,Sales,Sales Executive,No,No travel,3. 3-5 yrs,2. $3-5k,3,2,4,4221,5,No,0,0.1530809818059486,Low
+131,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,3,4,2,13872,37,No,0,0.0254076236368877,Low
+132,Research & Development,Laboratory Technician,No,No travel,3. 3-5 yrs,1. Under $3k,2,2,4,2042,3,No,0,0.3450045137036182,Low
+133,Human Resources,Human Resources,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,1,3,3,2073,3,Yes,1,0.753386011629761,High
+134,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,4,3,2956,1,No,0,0.3103071423902544,Low
+137,Research & Development,Laboratory Technician,Yes,Frequent travel,1. Up to 1 yr,1. Under $3k,4,4,3,2926,1,Yes,1,0.8389085156209682,High
+138,Research & Development,Research Scientist,No,Rare travel,5. 10+ yrs,2. $3-5k,3,1,3,4809,16,No,0,0.0783953048394394,Low
+139,Research & Development,Healthcare Representative,No,No travel,1. Up to 1 yr,3. $5-10k,4,3,4,5163,1,No,0,0.0359379687172763,Low
+140,Human Resources,Manager,No,No travel,3. 3-5 yrs,4. $10k+,4,3,3,18844,3,No,0,0.0432773935925554,Low
+141,Research & Development,Research Director,Yes,Frequent travel,4. 6-10 yrs,4. $10k+,2,1,2,18172,8,No,0,0.4352447300554037,Medium
+142,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,3,5744,6,Yes,1,0.7208227558316607,High
+143,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,4,4,3,2889,2,No,0,0.1377047751429024,Low
+144,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,2,3,2871,0,No,0,0.4400084854090774,Medium
+145,Research & Development,Healthcare Representative,No,Frequent travel,5. 10+ yrs,3. $5-10k,1,1,2,7484,13,No,0,0.842859111770767,High
+147,Research & Development,Laboratory Technician,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,3,1,3,6074,9,Yes,1,0.7597771348183151,High
+148,Human Resources,Manager,Yes,No travel,3. 3-5 yrs,4. $10k+,4,4,3,17328,5,No,0,0.167508687342793,Low
+150,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,2,3,2774,5,No,0,0.4559493267840094,Medium
+151,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,2. $3-5k,2,3,3,4505,1,No,0,0.3558565509857715,Low
+152,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,3,3,7428,5,No,0,0.1569613345616392,Low
+153,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,1,3,3,11631,11,No,0,0.1637418661624709,Low
+154,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,4,2,3,9738,9,No,0,0.2123679589126751,Low
+155,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,1,3,2835,1,No,0,0.472228009324918,Medium
+158,Sales,Manager,Yes,Frequent travel,5. 10+ yrs,4. $10k+,4,3,4,16959,25,No,0,0.0632010911141006,Low
+159,Research & Development,Research Scientist,No,Frequent travel,4. 6-10 yrs,1. Under $3k,3,1,2,2613,10,No,0,0.2533878565849464,Low
+160,Sales,Sales Executive,No,No travel,4. 6-10 yrs,3. $5-10k,2,3,4,6146,7,No,0,0.1869035997217617,Low
+161,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,2,2,3,4963,5,Yes,1,0.6966120611003948,Medium
+162,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,3,1,3,19537,20,No,0,0.1626228240552823,Low
+163,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,3,2,2,6172,7,Yes,1,0.9009030284176271,High
+164,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,3,2,2368,5,No,0,0.4383942423808254,Medium
+165,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,4. $10k+,4,4,2,10312,40,Yes,1,0.0810735995766201,Low
+167,Sales,Sales Representative,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,2,1675,0,Yes,1,0.9059692572533132,High
+169,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,1. Under $3k,4,3,3,2523,2,No,0,0.4938100780551582,Medium
+170,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,3. $5-10k,1,3,2,6567,15,No,0,0.0959654428578053,Low
+171,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,2. $3-5k,3,2,3,4739,3,No,0,0.3269935581955343,Low
+174,Sales,Sales Executive,No,Frequent travel,2. 2 yrs,3. $5-10k,4,3,3,9208,2,No,0,0.4292120769507273,Medium
+175,Sales,Sales Executive,Yes,Rare travel,2. 2 yrs,2. $3-5k,3,2,3,4559,2,Yes,1,0.9314580247004408,High
+176,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,3,8189,9,No,0,0.3667888892474565,Low
+177,Human Resources,Human Resources,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,3,3,2942,8,No,0,0.182593709440465,Low
+178,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,2,3,4941,3,No,0,0.156874755555955,Low
+179,Research & Development,Manufacturing Director,No,Frequent travel,3. 3-5 yrs,4. $10k+,4,1,3,10650,4,Yes,1,0.3395176585084813,Low
+182,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,3,4,4,5902,15,No,0,0.0773493719642822,Low
+183,Sales,Sales Executive,No,Rare travel,2. 2 yrs,3. $5-10k,3,1,3,8639,2,No,0,0.6181235087343722,Medium
+184,Human Resources,Human Resources,Yes,Rare travel,5. 10+ yrs,3. $5-10k,4,3,1,6347,11,No,0,0.4041631893288612,Medium
+190,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,1,4,4200,5,Yes,1,0.6728735342105074,Medium
+192,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,3,2,3452,6,No,0,0.3392541609482726,Low
+193,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,3,4317,3,No,0,0.6119299970316285,Medium
+194,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,1,2,2632,5,No,0,0.3270241621037283,Low
+195,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,2. $3-5k,4,4,4,4668,8,No,0,0.0374769661696529,Low
+197,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,4,3,3204,3,No,0,0.3884663355887814,Low
+198,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,2,3,2720,5,No,0,0.4402289428899494,Medium
+199,Research & Development,Manager,No,Frequent travel,4. 6-10 yrs,4. $10k+,1,4,2,17181,7,No,0,0.3310615384609495,Low
+200,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,3,3,2238,5,No,0,0.3357831971517271,Low
+201,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,2,3,1483,1,No,0,0.523000312054944,Medium
+202,Research & Development,Research Scientist,No,Frequent travel,5. 10+ yrs,3. $5-10k,2,2,3,5605,20,No,0,0.2543469962234332,Low
+204,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,3,3,7295,10,No,0,0.0886462059756701,Low
+205,Sales,Sales Representative,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,3,2,1,2306,7,No,0,0.8931512961711371,High
+206,Research & Development,Laboratory Technician,No,Rare travel,5. 10+ yrs,1. Under $3k,2,2,1,2348,17,No,0,0.2245455109924271,Low
+207,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,4,2,3,8998,9,No,0,0.3139120558957784,Low
+208,Research & Development,Manufacturing Director,No,No travel,4. 6-10 yrs,2. $3-5k,3,4,3,4319,10,No,0,0.0129998911625563,Low
+211,Research & Development,Manufacturing Director,No,Rare travel,1. Up to 1 yr,3. $5-10k,3,2,3,6132,1,No,0,0.3612262819815985,Low
+214,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,2. $3-5k,2,2,2,3346,1,No,0,0.8548849644734242,High
+215,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,4,3,2,10855,12,No,0,0.2462701113213276,Low
+216,Sales,Sales Representative,No,Frequent travel,3. 3-5 yrs,1. Under $3k,3,3,3,2231,4,No,0,0.5690645446053003,Medium
+217,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,4,3,3,2323,2,No,0,0.1033287116238594,Low
+218,Research & Development,Research Scientist,No,No travel,2. 2 yrs,1. Under $3k,2,4,1,2024,2,No,0,0.198567960450487,Low
+221,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,1,2713,5,No,0,0.2813248641119872,Low
+223,Research & Development,Healthcare Representative,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,3,1,9439,5,No,0,0.3970464909735537,Low
+224,Research & Development,Research Scientist,Yes,No travel,1. Up to 1 yr,1. Under $3k,3,3,2,2566,1,No,0,0.4258966959642401,Medium
+226,Research & Development,Manager,No,Rare travel,3. 3-5 yrs,4. $10k+,2,3,3,19926,5,No,0,0.0957440076091765,Low
+227,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,1,3,2451,9,No,0,0.2583088179481345,Low
+228,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,3,9419,10,No,0,0.2185968466593139,Low
+230,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,1,4,8686,8,No,0,0.2290388497902498,Low
+231,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,3,3,3038,5,No,0,0.2782357633946502,Low
+233,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,2,3,2,3058,5,No,0,0.7343317232927935,High
+235,Sales,Sales Representative,No,Frequent travel,1. Up to 1 yr,1. Under $3k,1,3,4,2325,0,Yes,1,0.924628122671698,High
+238,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,1. Under $3k,2,4,2,2088,8,No,0,0.794334278573798,High
+239,Research & Development,Laboratory Technician,No,No travel,5. 10+ yrs,2. $3-5k,1,3,3,3072,12,No,0,0.11229537521701,Low
+240,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,1,3,4,5006,5,No,0,0.6123685008404972,Medium
+241,Research & Development,Research Scientist,Yes,Rare travel,2. 2 yrs,2. $3-5k,1,3,3,4257,2,No,0,0.4774178308476414,Medium
+242,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,4,2500,3,No,0,0.1914664163021673,Low
+243,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,2,2,1102,1,Yes,1,0.533243504641137,Medium
+244,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,1,2,3,10453,24,No,0,0.1278090607840651,Low
+245,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,1. Under $3k,4,3,3,2288,2,No,0,0.394412372896404,Low
+246,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,4,3,3,3929,4,No,0,0.6158274413650884,Medium
+247,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,4,3,2311,3,No,0,0.3015333100914231,Low
+248,Sales,Sales Representative,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,2,2,2,3140,4,Yes,1,0.858030672764123,High
+249,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,3,2,3690,3,No,0,0.326665268728933,Low
+250,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,4,3,4450,4,No,0,0.1140135160486616,Low
+252,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,2,4,3,2756,8,No,0,0.0590248196423986,Low
+253,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,4,3,19033,20,No,0,0.0568363519297597,Low
+254,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,2,3,3,18722,24,No,0,0.0069811050782228,Low
+256,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,4,2,9547,10,No,0,0.0765786284619353,Low
+258,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,4. $10k+,2,4,3,13734,7,No,0,0.0310978841266872,Low
+259,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,3,3,19999,33,No,0,0.0255894894787373,Low
+260,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,2,4,2,2279,7,No,0,0.1114882416149287,Low
+261,Research & Development,Manufacturing Director,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,3,2,3,5916,1,Yes,1,0.8959065629148111,High
+262,Research & Development,Research Scientist,No,No travel,3. 3-5 yrs,1. Under $3k,4,4,4,2089,5,No,0,0.0132330586919139,Low
+264,Research & Development,Manager,No,No travel,5. 10+ yrs,4. $10k+,4,1,3,16792,20,No,0,0.0943819741696024,Low
+267,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,1,2,2,3564,8,No,0,0.615481140668547,Medium
+269,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,2. $3-5k,2,2,3,4425,6,No,0,0.6755066430904832,Medium
+270,Research & Development,Manufacturing Director,No,No travel,3. 3-5 yrs,3. $5-10k,3,3,3,5265,5,No,0,0.0289181096925269,Low
+271,Research & Development,Manufacturing Director,No,Rare travel,1. Up to 1 yr,3. $5-10k,3,4,3,6553,1,No,0,0.2267780902140732,Low
+273,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,1,6261,7,No,0,0.0830373761316063,Low
+274,Research & Development,Manufacturing Director,No,Frequent travel,2. 2 yrs,2. $3-5k,1,3,3,4298,2,No,0,0.7292373229606808,High
+275,Research & Development,Manufacturing Director,Yes,No travel,4. 6-10 yrs,3. $5-10k,4,4,3,6804,7,No,0,0.0278335408422505,Low
+277,Research & Development,Research Scientist,Yes,Frequent travel,3. 3-5 yrs,2. $3-5k,3,4,4,3815,5,No,0,0.4057122242678677,Medium
+281,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,4,3,4,2741,7,No,0,0.741735609388173,High
+282,Research & Development,Healthcare Representative,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,1,2,3,6673,1,Yes,1,0.8431618902120981,High
+283,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,2,7639,10,Yes,1,0.0490885209520183,Low
+284,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,2,4,2,2328,4,No,0,0.4822393954177794,Medium
+286,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,1. Under $3k,4,2,3,2153,8,No,0,0.5914220435153842,Medium
+287,Research & Development,Healthcare Representative,No,No travel,3. 3-5 yrs,2. $3-5k,4,4,1,4876,3,No,0,0.1341337493721243,Low
+288,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,1,4,3,9396,4,No,0,0.0775795229538883,Low
+291,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,4,4,2,10400,14,Yes,1,0.3058916615707898,Low
+292,Research & Development,Manufacturing Director,No,No travel,5. 10+ yrs,3. $5-10k,3,3,3,8474,11,No,0,0.0710709391066136,Low
+293,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,4,3,9981,7,No,0,0.1888870407376219,Low
+296,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,2,2,1,12490,10,No,0,0.065338302293863,Low
+297,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,1,4,3,2657,5,Yes,1,0.5563499911659944,Medium
+298,Sales,Manager,Yes,Rare travel,1. Up to 1 yr,4. $10k+,4,4,3,13591,1,No,0,0.2335966456108708,Low
+299,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,1,3,2,6696,6,Yes,1,0.8268224394426292,High
+300,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,3,2,2058,6,Yes,1,0.2978304175179208,Low
+302,Sales,Sales Executive,No,No travel,5. 10+ yrs,3. $5-10k,4,4,3,8865,19,No,0,0.2311729280144478,Low
+303,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,4,3,5940,6,No,0,0.1148861299040821,Low
+304,Research & Development,Laboratory Technician,No,Rare travel,5. 10+ yrs,3. $5-10k,2,4,4,5914,13,No,0,0.1397715708434971,Low
+305,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,3,3,2622,3,No,0,0.368078718139095,Low
+306,Research & Development,Research Director,Yes,Frequent travel,4. 6-10 yrs,4. $10k+,4,2,3,12185,10,No,0,0.0955823200215874,Low
+307,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,3,1,2,10609,16,No,0,0.0449549479512221,Low
+308,Research & Development,Manufacturing Director,No,No travel,3. 3-5 yrs,2. $3-5k,3,3,3,4345,5,No,0,0.0350097282368555,Low
+309,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,3,3,2177,1,No,0,0.1485041550701308,Low
+311,Sales,Sales Representative,No,Frequent travel,4. 6-10 yrs,1. Under $3k,4,1,3,2793,9,No,0,0.5433019304694364,Medium
+312,Sales,Sales Executive,No,Frequent travel,5. 10+ yrs,3. $5-10k,4,2,3,7918,11,No,0,0.2172576443948012,Low
+314,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,3,4,8789,10,No,0,0.2473666529357872,Low
+315,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,2,2389,4,Yes,1,0.7544273878744148,High
+316,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,2. $3-5k,4,3,2,3212,2,No,0,0.6530125951964255,Medium
+319,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,4,3,3,19232,22,No,0,0.0827778705596472,Low
+321,Human Resources,Human Resources,No,Rare travel,2. 2 yrs,1. Under $3k,3,2,2,2267,2,No,0,0.6326241273109194,Medium
+323,Sales,Manager,No,Rare travel,4. 6-10 yrs,4. $10k+,4,4,2,19517,7,No,0,0.0210378321028335,Low
+325,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,1,2436,5,Yes,1,0.6894777016107256,Medium
+327,Sales,Manager,Yes,Rare travel,5. 10+ yrs,4. $10k+,4,4,3,16064,17,No,0,0.0629702635776528,Low
+328,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,1. Under $3k,1,1,4,2707,9,Yes,1,0.4887399686017082,Medium
+329,Sales,Manager,Yes,No travel,5. 10+ yrs,4. $10k+,3,1,4,19068,33,No,0,0.5298276675974789,Medium
+330,Sales,Sales Representative,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,3,3,3931,4,No,0,0.4637623687744235,Medium
+331,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,1,3730,3,Yes,1,0.7094433880371296,High
+332,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,3,3,2232,3,No,0,0.240280564334489,Low
+333,Sales,Sales Executive,No,No travel,3. 3-5 yrs,2. $3-5k,4,3,3,4465,3,No,0,0.2331021980419541,Low
+334,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,2. $3-5k,1,3,2,3072,1,No,0,0.3196854272683267,Low
+335,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,1,3,3319,9,No,0,0.3793756187660621,Low
+336,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,4,3,3,19202,24,No,0,0.0122748519978913,Low
+337,Research & Development,Research Director,No,Frequent travel,2. 2 yrs,4. $10k+,3,2,3,13675,2,No,0,0.350159926106572,Low
+338,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,4,3,2,2911,2,No,0,0.1894790761517403,Low
+339,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,3. $5-10k,1,4,3,5957,11,No,0,0.2074446423854909,Low
+340,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,2,3920,3,No,0,0.3650887741839271,Low
+341,Research & Development,Manufacturing Director,No,Frequent travel,3. 3-5 yrs,3. $5-10k,3,1,3,6434,3,No,0,0.2895244794783763,Low
+342,Research & Development,Manufacturing Director,No,Frequent travel,1. Up to 1 yr,4. $10k+,3,1,3,10048,1,Yes,1,0.2756399911053162,Low
+343,Research & Development,Healthcare Representative,No,Frequent travel,5. 10+ yrs,4. $10k+,3,3,3,10938,19,No,0,0.4217741724431796,Medium
+346,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,4,3,3,2340,6,No,0,0.1382085017398451,Low
+347,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,1,4,3,6545,3,No,0,0.5067662401705451,Medium
+349,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,4,3,6931,3,No,0,0.1515559603288765,Low
+350,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,1,3,4898,4,No,0,0.0918106922678978,Low
+351,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,1,4,3,2593,9,No,0,0.6870783559071367,Medium
+352,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,3,1,3,19436,21,No,0,0.0081405107979107,Low
+353,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,3,2,2723,1,No,0,0.3499882796029653,Low
+355,Research & Development,Laboratory Technician,No,Frequent travel,3. 3-5 yrs,2. $3-5k,2,3,4,3479,5,Yes,1,0.7590009447349034,High
+359,Research & Development,Laboratory Technician,No,Frequent travel,3. 3-5 yrs,1. Under $3k,2,2,1,2794,5,No,0,0.544787943247188,Medium
+361,Sales,Sales Executive,No,No travel,4. 6-10 yrs,3. $5-10k,4,4,3,5249,8,No,0,0.0950007187335212,Low
+362,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,1. Under $3k,1,4,3,2176,6,No,0,0.4920509380421496,Medium
+363,Sales,Manager,Yes,Rare travel,4. 6-10 yrs,4. $10k+,2,3,2,16872,7,No,0,0.9070518897970816,High
+364,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,2. $3-5k,3,1,1,3485,0,Yes,1,0.5845476994873886,Medium
+366,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,3. $5-10k,2,1,3,6644,0,No,0,0.4076379631865503,Medium
+367,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,3,5582,9,No,0,0.4429264994069425,Medium
+369,Research & Development,Healthcare Representative,No,No travel,4. 6-10 yrs,2. $3-5k,1,2,3,4000,6,No,0,0.0324641744808802,Low
+372,Research & Development,Healthcare Representative,Yes,Rare travel,5. 10+ yrs,4. $10k+,4,3,3,13496,20,No,0,0.2141460311023681,Low
+373,Research & Development,Laboratory Technician,No,Rare travel,5. 10+ yrs,2. $3-5k,4,4,3,3210,15,No,0,0.0834009188166157,Low
+374,Research & Development,Manager,Yes,Rare travel,5. 10+ yrs,4. $10k+,1,4,3,19045,36,No,0,0.070189520359111,Low
+376,Research & Development,Manager,Yes,No travel,4. 6-10 yrs,4. $10k+,2,1,2,11849,10,Yes,1,0.5897245092775072,Medium
+377,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,4,2,2070,5,No,0,0.0528766559982326,Low
+378,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,3,4,6502,5,No,0,0.0847255439321485,Low
+379,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,4,3230,3,No,0,0.2522339435131399,Low
+380,Research & Development,Research Director,Yes,No travel,3. 3-5 yrs,4. $10k+,4,1,3,13603,5,No,0,0.0800286852973582,Low
+381,Research & Development,Manager,No,Rare travel,4. 6-10 yrs,4. $10k+,2,2,2,11996,7,No,0,0.2805973754236096,Low
+382,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,1,1,3,5605,8,No,0,0.753615336854566,High
+384,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,3. $5-10k,2,3,1,6397,6,No,0,0.1023689346070788,Low
+385,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,2,1,2,19144,10,No,0,0.026276296305755,Low
+386,Research & Development,Research Director,Yes,Rare travel,3. 3-5 yrs,4. $10k+,3,3,2,17584,5,No,0,0.0463226886067069,Low
+387,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,2. $3-5k,3,2,3,4907,20,No,0,0.1114321190932214,Low
+388,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,2. $3-5k,4,2,2,4554,10,No,0,0.1220992970565788,Low
+389,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,3,5415,10,No,0,0.477556868793389,Medium
+390,Research & Development,Healthcare Representative,Yes,Frequent travel,3. 3-5 yrs,2. $3-5k,1,1,3,4741,5,No,0,0.8932706330006567,High
+391,Research & Development,Research Scientist,No,Rare travel,5. 10+ yrs,1. Under $3k,4,4,3,2115,17,No,0,0.0533482032530201,Low
+392,Research & Development,Laboratory Technician,Yes,Frequent travel,1. Up to 1 yr,2. $3-5k,3,4,1,3161,1,Yes,1,0.762211749023074,High
+393,Research & Development,Healthcare Representative,No,Rare travel,2. 2 yrs,3. $5-10k,4,4,3,5745,2,No,0,0.2388708059167761,Low
+394,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,2,1,3,2373,3,Yes,1,0.8690248479073722,High
+395,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,4,3,3310,5,No,0,0.0621740371720471,Low
+396,Research & Development,Research Director,Yes,Frequent travel,3. 3-5 yrs,4. $10k+,1,3,3,18665,3,No,0,0.7367881560872304,High
+397,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,2,3,3,4485,8,No,0,0.745776968211312,High
+399,Sales,Sales Representative,No,Frequent travel,2. 2 yrs,1. Under $3k,2,4,2,2789,2,No,0,0.6707073257687862,Medium
+401,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,5828,8,Yes,1,0.8876309476893969,High
+403,Research & Development,Research Scientist,Yes,Frequent travel,3. 3-5 yrs,1. Under $3k,4,2,2,2326,4,No,0,0.4827771809631257,Medium
+404,Sales,Sales Executive,No,Frequent travel,5. 10+ yrs,4. $10k+,2,3,4,13525,20,No,0,0.3854564689408458,Low
+405,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,3,3,1420,0,Yes,1,0.4205143767795021,Medium
+406,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,2,3,2,8020,11,No,0,0.2380324000779939,Low
+407,Research & Development,Laboratory Technician,No,Frequent travel,1. Up to 1 yr,2. $3-5k,4,3,3,3688,1,No,0,0.1616686237137019,Low
+408,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,3. $5-10k,2,4,3,5482,4,No,0,0.2058555604832141,Low
+410,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,2,4,3,16015,22,No,0,0.029854317975944,Low
+411,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,3,1200,0,No,0,0.6988888995414357,Medium
+412,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,2,3,5661,8,No,0,0.1443496499683297,Low
+416,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,2,6929,8,No,0,0.4543415152430947,Medium
+417,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,3. $5-10k,4,3,2,9613,18,No,0,0.004035096877645,Low
+419,Research & Development,Laboratory Technician,No,No travel,4. 6-10 yrs,3. $5-10k,2,2,3,5674,9,No,0,0.1770078781819396,Low
+420,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,3,4,2,5484,13,No,0,0.1115534855955396,Low
+421,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,2,1,3,12061,10,No,0,0.1447344089979473,Low
+422,Research & Development,Healthcare Representative,Yes,No travel,3. 3-5 yrs,3. $5-10k,3,4,3,5660,5,No,0,0.3342950403429574,Low
+423,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,4,3,3,4821,5,No,0,0.4880070699222406,Medium
+424,Human Resources,Human Resources,No,Rare travel,2. 2 yrs,3. $5-10k,1,1,3,6410,2,No,0,0.8474086932509077,High
+425,Research & Development,Laboratory Technician,No,Frequent travel,5. 10+ yrs,3. $5-10k,1,1,3,5210,24,No,0,0.5637028683470698,Medium
+426,Research & Development,Research Scientist,Yes,Rare travel,2. 2 yrs,1. Under $3k,4,3,1,2695,2,No,0,0.4390150456229193,Medium
+428,Research & Development,Manager,No,Frequent travel,4. 6-10 yrs,4. $10k+,2,4,3,11878,10,No,0,0.2141526340930014,Low
+429,Research & Development,Manager,Yes,Rare travel,5. 10+ yrs,4. $10k+,1,3,3,17068,21,No,0,0.5720802316444824,Medium
+430,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,1. Under $3k,4,3,3,2455,8,No,0,0.1425828626367306,Low
+431,Research & Development,Healthcare Representative,Yes,Rare travel,4. 6-10 yrs,4. $10k+,3,3,3,13964,7,No,0,0.5402121904682791,Medium
+433,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,2,3,2,4941,8,Yes,1,0.6474941510230474,Medium
+434,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,2,3,2,2478,4,No,0,0.6832975568171046,Medium
+436,Sales,Sales Executive,Yes,Rare travel,5. 10+ yrs,3. $5-10k,2,3,3,5228,13,No,0,0.9425272581369736,High
+437,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,3,4478,5,No,0,0.5426120806827464,Medium
+438,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,7547,7,No,0,0.0266355964263929,Low
+439,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,1,2,5055,7,No,0,0.2319332359695817,Low
+440,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,4,1,2,3464,3,Yes,1,0.8957601363826587,High
+441,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,5775,10,No,0,0.0313048658423701,Low
+442,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,3,3,8943,10,No,0,0.1580797074203292,Low
+444,Research & Development,Manager,No,Frequent travel,5. 10+ yrs,4. $10k+,4,3,3,19272,21,No,0,0.337974848809544,Low
+445,Sales,Sales Executive,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,3,4,2,5238,1,Yes,1,0.6256298124588445,Medium
+446,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,2. $3-5k,4,2,2,4682,7,No,0,0.4517256962367416,Medium
+447,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,3,4,3,18300,3,No,0,0.0410419646449501,Low
+448,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,3,4,5257,9,No,0,0.3485737198776308,Low
+449,Sales,Sales Executive,Yes,No travel,3. 3-5 yrs,3. $5-10k,2,3,3,6349,5,No,0,0.4405766220596572,Medium
+450,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,2. $3-5k,3,4,2,4869,4,No,0,0.2485509379552017,Low
+451,Research & Development,Healthcare Representative,No,Rare travel,1. Up to 1 yr,3. $5-10k,1,3,2,9985,1,No,0,0.4205521150049128,Medium
+452,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,4,3,3697,10,No,0,0.1921070212438013,Low
+453,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,2,2,7457,4,No,0,0.4758346862057404,Medium
+454,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,1,2,2,2119,7,Yes,1,0.8467298007460703,High
+455,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,2,3,3983,3,No,0,0.5214778119891809,Medium
+456,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,3,6118,10,No,0,0.0859160589929745,Low
+458,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,2,3,6214,8,No,0,0.2588409771303308,Low
+460,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,2,6347,6,No,0,0.0686764341761696,Low
+461,Research & Development,Research Director,Yes,Rare travel,5. 10+ yrs,4. $10k+,4,3,3,11510,11,No,0,0.0912267451396743,Low
+462,Research & Development,Manufacturing Director,Yes,Rare travel,5. 10+ yrs,3. $5-10k,4,3,2,7143,11,No,0,0.3487212375698614,Low
+463,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,2,4,3,8268,7,No,0,0.4300515096626583,Medium
+464,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,3. $5-10k,2,3,3,8095,16,No,0,0.0893204185794612,Low
+465,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,2,2904,4,No,0,0.1910987754552171,Low
+466,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,2,4,3,6032,5,No,0,0.6017215823925567,Medium
+467,Sales,Sales Representative,No,Frequent travel,1. Up to 1 yr,1. Under $3k,3,2,3,2976,0,No,0,0.8023649355070192,High
+468,Research & Development,Research Director,No,Rare travel,1. Up to 1 yr,4. $10k+,4,1,3,15992,1,No,0,0.2270249044528214,Low
+469,Sales,Sales Executive,No,No travel,3. 3-5 yrs,2. $3-5k,3,4,2,4649,4,No,0,0.0559031428163375,Low
+470,Human Resources,Human Resources,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,3,3,3,2696,3,No,0,0.6216627790588948,Medium
+471,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,1. Under $3k,2,3,3,2370,8,No,0,0.2004670066715313,Low
+473,Sales,Manager,No,Rare travel,1. Up to 1 yr,4. $10k+,3,1,1,12504,0,No,0,0.6231899662612773,Medium
+474,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,3,5974,7,No,0,0.4497701468971279,Medium
+475,Sales,Sales Executive,Yes,No travel,2. 2 yrs,2. $3-5k,3,4,4,4736,2,No,0,0.8700863861307644,High
+476,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,3,5296,8,No,0,0.1408704904230311,Low
+477,Research & Development,Healthcare Representative,No,Rare travel,1. Up to 1 yr,3. $5-10k,4,1,3,6781,1,No,0,0.1767794521450674,Low
+478,Sales,Sales Representative,Yes,Frequent travel,3. 3-5 yrs,1. Under $3k,2,1,3,2174,3,Yes,1,0.99158760851745,High
+479,Sales,Sales Executive,No,No travel,1. Up to 1 yr,3. $5-10k,4,4,3,6653,1,No,0,0.0987855010808124,Low
+481,Sales,Sales Executive,No,Frequent travel,5. 10+ yrs,3. $5-10k,4,1,3,9699,13,No,0,0.2811241796849377,Low
+482,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,4,3,6755,3,No,0,0.0724723057169154,Low
+483,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,3,4,3,2213,7,No,0,0.209998338938436,Low
+484,Sales,Sales Representative,No,No travel,3. 3-5 yrs,1. Under $3k,4,1,2,2610,3,No,0,0.5869460461069834,Medium
+485,Sales,Sales Representative,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,3,2851,1,Yes,1,0.8901384927952317,High
+486,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,3452,5,No,0,0.3976614263849534,Low
+487,Research & Development,Manufacturing Director,No,No travel,1. Up to 1 yr,3. $5-10k,3,3,4,5258,1,No,0,0.1345890740896104,Low
+488,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,2,1,3,9355,8,Yes,1,0.5096932464513552,Medium
+491,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,4. $10k+,4,4,3,10496,4,No,0,0.3080922575920189,Low
+492,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,3,6380,6,Yes,1,0.7100944952913849,High
+493,Research & Development,Research Scientist,Yes,Rare travel,2. 2 yrs,1. Under $3k,2,3,3,2657,2,No,0,0.6365144283234084,Medium
+494,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,3,3,2716,1,Yes,1,0.5215452301308592,Medium
+495,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,4,3,2201,3,No,0,0.2967585793197566,Low
+496,Research & Development,Healthcare Representative,No,Rare travel,1. Up to 1 yr,3. $5-10k,2,3,3,6540,1,No,0,0.3314366287827846,Low
+497,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,4,3,3816,5,No,0,0.2601129248106454,Low
+498,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,3,5253,7,No,0,0.1136474542258711,Low
+499,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,4. $10k+,3,2,3,10965,5,No,0,0.3260330472582819,Low
+500,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,3,2,4936,7,No,0,0.0958587896942034,Low
+501,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,3,4,3,2543,2,No,0,0.1366436821625856,Low
+502,Sales,Sales Executive,Yes,No travel,3. 3-5 yrs,3. $5-10k,4,1,2,5304,5,Yes,1,0.7985435390363563,High
+505,Research & Development,Manager,Yes,Rare travel,3. 3-5 yrs,4. $10k+,4,3,3,16659,5,No,0,0.0658245310546867,Low
+507,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,4,4260,5,No,0,0.4328960135685585,Medium
+508,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,3,3,2476,1,No,0,0.7222053936028051,High
+510,Research & Development,Research Scientist,No,Frequent travel,4. 6-10 yrs,2. $3-5k,1,3,3,3102,6,Yes,1,0.3817925787431659,Low
+511,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,2,1,3,2244,2,No,0,0.4611358905817793,Medium
+513,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,2,3,7596,10,No,0,0.444912210104199,Medium
+514,Research & Development,Research Scientist,Yes,Frequent travel,1. Up to 1 yr,1. Under $3k,4,3,3,2285,1,Yes,1,0.8994499232752239,High
+515,Research & Development,Laboratory Technician,No,Rare travel,5. 10+ yrs,2. $3-5k,1,4,2,3034,18,No,0,0.3464386906472936,Low
+516,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,2,4,3,5715,5,No,0,0.1458235683748115,Low
+517,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,2,3,2576,5,No,0,0.4005499870906926,Medium
+518,Research & Development,Manufacturing Director,Yes,Rare travel,1. Up to 1 yr,2. $3-5k,2,3,2,4197,1,No,0,0.4797349471799836,Medium
+520,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,2,1,3,14336,25,No,0,0.0397745650152124,Low
+521,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,2. $3-5k,3,2,3,3448,1,No,0,0.3905892291358666,Low
+522,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,1,1,2,19406,4,No,0,0.2265482997228326,Low
+523,Sales,Sales Executive,No,No travel,3. 3-5 yrs,3. $5-10k,3,3,3,6538,3,No,0,0.3254301341510163,Low
+524,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,2. $3-5k,1,2,1,4306,13,No,0,0.1440122275749619,Low
+525,Research & Development,Laboratory Technician,No,Frequent travel,3. 3-5 yrs,1. Under $3k,4,4,3,2258,3,No,0,0.6151466247610837,Medium
+526,Research & Development,Healthcare Representative,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,3,3,4522,5,No,0,0.4573077274640838,Medium
+527,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,4,2,3,4487,5,No,0,0.7281519208869873,High
+529,Research & Development,Research Scientist,Yes,No travel,5. 10+ yrs,2. $3-5k,3,2,3,4449,13,No,0,0.6048545718320968,Medium
+530,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,4,3,2218,4,No,0,0.4645222415177479,Medium
+531,Research & Development,Manager,Yes,Frequent travel,5. 10+ yrs,4. $10k+,3,2,3,19197,21,No,0,0.1013899188789906,Low
+532,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,4. $10k+,1,3,2,13212,7,No,0,0.1040041315263844,Low
+533,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,2,3,6577,5,No,0,0.6257072548224353,Medium
+534,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,2,3,8392,10,No,0,0.1408154445187569,Low
+536,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,3,3,4558,10,No,0,0.3525723612293228,Low
+538,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,2. $3-5k,1,1,3,4031,2,Yes,1,0.4574935820072033,Medium
+543,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,3,4,3,7969,5,No,0,0.1877768385834108,Low
+544,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,4,1,2,2654,2,No,0,0.0858794954595246,Low
+546,Research & Development,Manager,No,Rare travel,3. 3-5 yrs,4. $10k+,4,4,1,16555,5,No,0,0.0308040553045495,Low
+547,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,2. $3-5k,3,1,3,4556,5,No,0,0.5803046435800396,Medium
+548,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,3,3,6091,5,No,0,0.2024738220529859,Low
+549,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,1,1,1,19566,29,No,0,0.2225063163687946,Low
+550,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,3,2,4810,10,No,0,0.0470399536645489,Low
+551,Research & Development,Healthcare Representative,No,Frequent travel,4. 6-10 yrs,2. $3-5k,4,4,4,4523,6,No,0,0.0827501605208076,Low
+554,Sales,Sales Representative,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,2,1,3,3202,5,Yes,1,0.9499449280672962,High
+555,Sales,Sales Representative,No,Frequent travel,2. 2 yrs,1. Under $3k,3,4,2,2351,2,Yes,1,0.6633768383632622,Medium
+556,Research & Development,Laboratory Technician,Yes,Frequent travel,1. Up to 1 yr,1. Under $3k,4,4,3,1702,1,No,0,0.7043235103535121,High
+558,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,3,3,18041,20,No,0,0.0107318005996271,Low
+560,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,1,1,2886,3,No,0,0.2599331022070383,Low
+562,Research & Development,Laboratory Technician,No,No travel,3. 3-5 yrs,1. Under $3k,4,3,1,2097,5,No,0,0.1540661942901229,Low
+564,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,3,2,3,11935,10,No,0,0.0770060197520873,Low
+565,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,2,3,4,2546,2,Yes,1,0.7356089923102124,High
+566,Human Resources,Human Resources,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,1,4,2564,1,Yes,1,0.6399678769909065,Medium
+567,Sales,Sales Executive,No,No travel,4. 6-10 yrs,3. $5-10k,1,3,3,8412,9,No,0,0.3842426784837237,Low
+568,Sales,Manager,No,Rare travel,1. Up to 1 yr,4. $10k+,4,1,2,14118,1,No,0,0.412996738582883,Medium
+569,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,2,3,17046,27,No,0,0.3730336246470946,Low
+571,Research & Development,Laboratory Technician,No,No travel,5. 10+ yrs,1. Under $3k,4,3,2,2564,11,No,0,0.2209727981378927,Low
+573,Sales,Sales Executive,No,Frequent travel,5. 10+ yrs,4. $10k+,1,3,4,10266,18,No,0,0.6580670059812631,Medium
+574,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,1,3,5070,5,No,0,0.0787953359393437,Low
+575,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,3,1,1,17861,3,No,0,0.2457229640578498,Low
+577,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,3,4230,5,No,0,0.582243649825367,Medium
+578,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,2. $3-5k,3,3,3,3780,1,No,0,0.4486234460242798,Medium
+579,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,4,3,2768,7,No,0,0.1762978203629105,Low
+580,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,3,3,9071,3,No,0,0.425005887090976,Medium
+581,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,4. $10k+,2,3,4,10648,13,No,0,0.0105671082619394,Low
+582,Research & Development,Manager,Yes,Rare travel,4. 6-10 yrs,4. $10k+,3,2,4,13610,7,Yes,1,0.6510863308412215,Medium
+584,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,1,3,3408,4,Yes,1,0.5621382150895134,Medium
+585,Sales,Sales Representative,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,4,3,2983,3,No,0,0.6406012108493712,Medium
+586,Research & Development,Healthcare Representative,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,3,7632,8,No,0,0.4513941810370733,Medium
+587,Research & Development,Healthcare Representative,No,Frequent travel,1. Up to 1 yr,3. $5-10k,3,1,3,9824,1,Yes,1,0.6202839944171179,Medium
+590,Human Resources,Human Resources,Yes,Frequent travel,3. 3-5 yrs,3. $5-10k,1,2,3,9950,3,Yes,1,0.928606598314404,High
+591,Research & Development,Laboratory Technician,No,Frequent travel,2. 2 yrs,1. Under $3k,3,2,3,2093,2,No,0,0.569310719301263,Medium
+592,Sales,Sales Executive,No,No travel,4. 6-10 yrs,3. $5-10k,4,2,2,9980,10,No,0,0.3513335460209152,Low
+593,Research & Development,Laboratory Technician,No,Frequent travel,2. 2 yrs,2. $3-5k,3,3,3,3894,2,Yes,1,0.842415290401953,High
+595,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,2,3,4051,9,No,0,0.3367843726463588,Low
+597,Sales,Manager,No,Rare travel,4. 6-10 yrs,4. $10k+,2,1,3,16835,10,No,0,0.2114334043898437,Low
+599,Sales,Sales Executive,No,No travel,5. 10+ yrs,3. $5-10k,4,4,3,6230,14,No,0,0.0494068839542439,Low
+600,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,2. $3-5k,3,2,3,4717,11,No,0,0.5229603512245469,Medium
+601,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,4. $10k+,3,2,3,13237,20,No,0,0.1316821659178456,Low
+602,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,2. $3-5k,3,3,3,3755,8,No,0,0.3028470212409261,Low
+604,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,4,6582,6,No,0,0.4721979780147546,Medium
+605,Research & Development,Manufacturing Director,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,1,4,2,7406,10,No,0,0.3692579068323861,Low
+606,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,2. $3-5k,2,4,4,4805,8,No,0,0.0498986340741326,Low
+608,Human Resources,Human Resources,Yes,Frequent travel,4. 6-10 yrs,1. Under $3k,3,2,2,2741,7,Yes,1,0.8384863823630273,High
+611,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,4,4,4262,3,No,0,0.1784713239616172,Low
+612,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,3,1,3,16184,6,No,0,0.0504260014956431,Low
+613,Sales,Manager,No,Rare travel,3. 3-5 yrs,4. $10k+,4,3,2,11557,5,No,0,0.226674655254861,Low
+614,Sales,Sales Representative,Yes,Frequent travel,1. Up to 1 yr,1. Under $3k,2,2,3,1878,0,Yes,1,0.9597070701962236,High
+615,Sales,Sales Executive,No,No travel,1. Up to 1 yr,4. $10k+,1,3,3,10932,1,No,0,0.4623106859437739,Medium
+616,Research & Development,Healthcare Representative,Yes,No travel,4. 6-10 yrs,3. $5-10k,3,1,3,6811,8,No,0,0.4340283523963109,Medium
+618,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,2. $3-5k,3,1,3,4306,0,No,0,0.5918963740309026,Medium
+620,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,1,3,4859,5,No,0,0.2291727477223911,Low
+621,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,5337,10,No,0,0.1354009654562132,Low
+622,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,4,3,1,2340,1,Yes,1,0.9840805232657228,High
+623,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,4,7491,6,No,0,0.2149601002201951,Low
+624,Research & Development,Healthcare Representative,No,Frequent travel,2. 2 yrs,4. $10k+,3,1,2,10527,2,No,0,0.3557505317107529,Low
+625,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,1,2,3,16595,18,No,0,0.2266852725121247,Low
+626,Sales,Sales Executive,No,No travel,4. 6-10 yrs,3. $5-10k,2,1,3,8834,9,No,0,0.2523832253740427,Low
+630,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,1,4,3,5577,10,No,0,0.5382193242516333,Medium
+631,Sales,Sales Executive,No,No travel,3. 3-5 yrs,2. $3-5k,3,4,3,4707,4,Yes,1,0.1308741550865961,Low
+632,Sales,Sales Representative,No,Frequent travel,2. 2 yrs,1. Under $3k,4,4,3,2400,2,No,0,0.4603909335226618,Medium
+634,Research & Development,Healthcare Representative,No,Rare travel,1. Up to 1 yr,3. $5-10k,3,3,3,9824,1,No,0,0.053050804837905,Low
+635,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,2,2,6447,6,No,0,0.4904604556143306,Medium
+638,Research & Development,Research Director,Yes,Rare travel,5. 10+ yrs,4. $10k+,3,4,3,19502,31,No,0,0.0108165781976,Low
+639,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,4,2,3,2725,6,No,0,0.3310824244851839,Low
+641,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,2,1,4,6272,5,No,0,0.2518286254598847,Low
+643,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,4,3,2127,1,No,0,0.4334586062879728,Medium
+644,Human Resources,Manager,No,Frequent travel,5. 10+ yrs,4. $10k+,2,1,3,18200,32,No,0,0.4171354974918755,Medium
+645,Sales,Sales Representative,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,2,3,2096,7,No,0,0.5477771120394861,Medium
+647,Research & Development,Laboratory Technician,Yes,Frequent travel,4. 6-10 yrs,1. Under $3k,3,1,3,2886,6,Yes,1,0.7078353787228394,High
+648,Sales,Sales Representative,No,Frequent travel,1. Up to 1 yr,1. Under $3k,1,2,4,2033,1,Yes,1,0.8263079176681286,High
+649,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,4,2,3,3622,6,No,0,0.3222040317363305,Low
+650,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,2,1,4233,3,Yes,1,0.7215726749938257,High
+652,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,1,3,3681,3,No,0,0.7492404630234015,High
+653,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,1,4,5460,7,No,0,0.0644727832110733,Low
+655,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,1,2,2187,5,No,0,0.0999157687735737,Low
+656,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,3,4,2,9602,3,No,0,0.5726717327276228,Medium
+657,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,4,4,2836,1,No,0,0.3375226374202047,Low
+659,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,3,3,4089,10,No,0,0.0596269940077045,Low
+661,Research & Development,Research Director,Yes,Rare travel,1. Up to 1 yr,4. $10k+,4,2,2,16627,1,No,0,0.3822218319128811,Low
+662,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,3,2,2619,0,No,0,0.4353438377216097,Medium
+663,Research & Development,Laboratory Technician,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,3,4,3,5679,8,No,0,0.6863706426955193,Medium
+664,Research & Development,Manager,No,Rare travel,3. 3-5 yrs,4. $10k+,1,4,1,15402,3,No,0,0.1487245431228253,Low
+665,Human Resources,Human Resources,No,Rare travel,2. 2 yrs,3. $5-10k,3,1,4,5985,2,No,0,0.6245785649126963,Medium
+666,Sales,Sales Representative,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,3,3,3,2579,8,No,0,0.7224943308096089,High
+667,Sales,Sales Representative,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,3041,4,Yes,1,0.57023651902896,Medium
+669,Sales,Sales Representative,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,3,3,3447,3,No,0,0.8224865473402195,High
+671,Research & Development,Manager,Yes,Rare travel,2. 2 yrs,4. $10k+,4,4,4,19513,2,No,0,0.1100524267225428,Low
+675,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,3,1,3,2773,2,No,0,0.258407645556395,Low
+677,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,3,3,7104,5,No,0,0.3526331928930778,Low
+679,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,1,2,6322,6,No,0,0.4079399065635751,Medium
+680,Research & Development,Research Scientist,No,Frequent travel,1. Up to 1 yr,1. Under $3k,3,3,3,2083,1,No,0,0.3287504961652345,Low
+682,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,1,4,4,8381,14,No,0,0.3861025217218768,Low
+683,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,4,2,2,2691,10,No,0,0.102076317006843,Low
+684,Sales,Sales Executive,No,Frequent travel,1. Up to 1 yr,2. $3-5k,1,1,3,4286,1,Yes,1,0.4782222836224912,Medium
+686,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,3,2659,3,No,0,0.5181625636251536,Medium
+689,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,3,9434,10,No,0,0.044342356052263,Low
+690,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,2,2,5561,6,No,0,0.3194464792404474,Low
+691,Research & Development,Research Scientist,No,Rare travel,5. 10+ yrs,3. $5-10k,4,2,3,6646,17,No,0,0.3603867034837926,Low
+692,Research & Development,Healthcare Representative,No,Frequent travel,5. 10+ yrs,3. $5-10k,4,3,1,7725,13,No,0,0.0590301414106903,Low
+698,Human Resources,Human Resources,No,Rare travel,4. 6-10 yrs,4. $10k+,2,3,4,10725,9,No,0,0.3818803339094742,Low
+699,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,2,2,3,8847,3,No,0,0.5045065806225638,Medium
+700,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,1,3,2045,4,No,0,0.4601232194448991,Medium
+701,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,3,1009,1,Yes,1,0.4381270755584355,Medium
+702,Research & Development,Research Scientist,Yes,Frequent travel,4. 6-10 yrs,2. $3-5k,1,1,3,3348,10,Yes,1,0.9223750301284714,High
+704,Research & Development,Laboratory Technician,No,No travel,1. Up to 1 yr,1. Under $3k,3,3,3,1281,1,No,0,0.1325358379276388,Low
+705,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,1,4,2819,3,No,0,0.2392459356972321,Low
+707,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,4,3,4851,3,No,0,0.0755877054650195,Low
+709,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,4,3,4028,7,No,0,0.113151971953765,Low
+710,Research & Development,Research Scientist,No,Frequent travel,4. 6-10 yrs,1. Under $3k,4,2,3,2720,10,No,0,0.074704511528999,Low
+712,Sales,Sales Executive,No,Rare travel,2. 2 yrs,3. $5-10k,2,2,3,8120,2,No,0,0.4052190796913056,Medium
+714,Sales,Sales Executive,Yes,Frequent travel,4. 6-10 yrs,2. $3-5k,4,4,3,4647,6,No,0,0.1463460987361931,Low
+715,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,2. $3-5k,4,4,3,4680,1,No,0,0.1247775452395728,Low
+716,Research & Development,Laboratory Technician,Yes,Rare travel,5. 10+ yrs,2. $3-5k,3,4,3,3221,20,No,0,0.1275656430676851,Low
+717,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,4,4,8621,8,No,0,0.2789857680908156,Low
+720,Sales,Sales Executive,No,Rare travel,2. 2 yrs,2. $3-5k,3,1,3,4577,2,Yes,1,0.788888534314365,High
+721,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,2. $3-5k,3,4,3,4553,20,No,0,0.2840128223245394,Low
+722,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,2,5396,10,No,0,0.104446112764711,Low
+723,Sales,Sales Executive,Yes,Frequent travel,3. 3-5 yrs,3. $5-10k,3,2,3,6796,4,Yes,1,0.8415642407865249,High
+724,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,2,7625,9,No,0,0.0351327733782131,Low
+725,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,3,7412,9,No,0,0.0514230067943148,Low
+727,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,4,3,3,11159,7,No,0,0.0324464666822353,Low
+728,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,4,3,4960,7,No,0,0.1973252399237607,Low
+729,Sales,Sales Executive,Yes,Frequent travel,5. 10+ yrs,4. $10k+,1,4,3,10475,18,No,0,0.3327017108310923,Low
+730,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,3,3,3,14814,5,No,0,0.0132257149672868,Low
+731,Human Resources,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,4,2,2,19141,21,No,0,0.2539196929163913,Low
+732,Sales,Sales Executive,No,Rare travel,2. 2 yrs,3. $5-10k,1,1,3,5405,2,No,0,0.8650737136791652,High
+733,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,3. $5-10k,1,4,2,8793,9,No,0,0.1021474613771857,Low
+734,Human Resources,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,4,3,19189,22,No,0,0.0590823263479445,Low
+738,Sales,Sales Representative,No,Rare travel,2. 2 yrs,2. $3-5k,2,4,3,3875,2,No,0,0.6569014742154853,Medium
+741,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,2,1,3,2216,7,Yes,1,0.7978477553956098,High
+742,Research & Development,Research Director,No,No travel,4. 6-10 yrs,4. $10k+,1,1,3,11713,8,No,0,0.098284602821715,Low
+743,Research & Development,Manufacturing Director,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,3,3,4,7861,1,No,0,0.2694317510614722,Low
+744,Research & Development,Laboratory Technician,No,No travel,3. 3-5 yrs,2. $3-5k,3,1,3,3708,5,No,0,0.701902635829179,High
+746,Sales,Sales Executive,Yes,Frequent travel,5. 10+ yrs,4. $10k+,3,4,2,13770,22,No,0,0.6647847918457891,Medium
+747,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,2,5304,8,No,0,0.471738881525608,Medium
+749,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,3,3,2642,1,No,0,0.4899177109332696,Medium
+752,Research & Development,Research Scientist,Yes,Frequent travel,2. 2 yrs,1. Under $3k,3,3,3,2759,2,Yes,1,0.7722828189346393,High
+754,Sales,Sales Executive,No,Frequent travel,2. 2 yrs,3. $5-10k,4,4,3,6804,2,No,0,0.2723586700034824,Low
+757,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,2,3,6142,5,No,0,0.5041474904560288,Medium
+758,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,2,4,2500,4,No,0,0.4272561608498627,Medium
+760,Human Resources,Human Resources,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,3,1,6389,8,No,0,0.3439509034658251,Low
+762,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,4. $10k+,4,3,2,11103,10,No,0,0.1530959929541372,Low
+763,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,4,4,2,2342,4,No,0,0.5798749507947838,Medium
+764,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,4,1,6811,7,No,0,0.4555331806134073,Medium
+766,Sales,Sales Representative,No,Rare travel,2. 2 yrs,1. Under $3k,2,4,3,2297,2,No,0,0.4505184917482427,Medium
+769,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,1. Under $3k,4,4,3,2450,2,No,0,0.1103071577167169,Low
+771,Research & Development,Healthcare Representative,No,No travel,1. Up to 1 yr,3. $5-10k,1,4,4,5093,1,No,0,0.0848715022326788,Low
+772,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,3. $5-10k,4,1,3,5309,10,No,0,0.3060069409980526,Low
+773,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,2. $3-5k,3,4,1,3057,1,No,0,0.6673484788071061,Medium
+775,Research & Development,Manufacturing Director,No,Rare travel,1. Up to 1 yr,3. $5-10k,1,2,3,5121,0,No,0,0.1979538789417681,Low
+776,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,1,3,4,16856,34,No,0,0.0584090443831876,Low
+780,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,4,4,2,2686,10,Yes,1,0.3428950366631934,Low
+781,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,2,6180,6,No,0,0.220294694882958,Low
+783,Sales,Sales Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,2,3,6632,8,No,0,0.9154706641796024,High
+784,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,2. $3-5k,3,1,3,3505,2,No,0,0.2051211137602075,Low
+785,Sales,Sales Executive,Yes,Frequent travel,3. 3-5 yrs,3. $5-10k,3,2,3,6397,5,Yes,1,0.8462463086564862,High
+786,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,6274,6,No,0,0.0574435861500143,Low
+787,Research & Development,Manager,Yes,Rare travel,3. 3-5 yrs,4. $10k+,1,4,3,19859,5,Yes,1,0.1014422036361853,Low
+789,Sales,Sales Executive,No,No travel,4. 6-10 yrs,3. $5-10k,1,1,3,7587,10,No,0,0.2849337648709308,Low
+791,Research & Development,Research Scientist,No,No travel,3. 3-5 yrs,2. $3-5k,4,4,3,4258,4,No,0,0.0621518594460724,Low
+792,Research & Development,Laboratory Technician,No,Frequent travel,2. 2 yrs,2. $3-5k,4,1,3,4364,2,No,0,0.868992340579796,High
+793,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,2,2,4335,8,No,0,0.3623857920805207,Low
+796,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,1,4,2,5326,4,Yes,1,0.8153372667043487,High
+797,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,2,3,3280,4,No,0,0.1010277947016333,Low
+799,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,1,4,3,5485,5,No,0,0.6678405942908874,Medium
+800,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,2. $3-5k,4,3,3,4342,4,No,0,0.3185848737356823,Low
+802,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,1,4,2,2782,5,No,0,0.5459811565723061,Medium
+803,Research & Development,Manufacturing Director,Yes,Frequent travel,5. 10+ yrs,3. $5-10k,1,1,3,5980,15,No,0,0.5618229199448123,Medium
+804,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,3,3,4381,6,No,0,0.3812423143729971,Low
+805,Sales,Sales Representative,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,1,2,2572,3,No,0,0.4869055839364264,Medium
+806,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,2. $3-5k,3,4,3,3833,2,No,0,0.2161013966284908,Low
+807,Research & Development,Healthcare Representative,No,Frequent travel,4. 6-10 yrs,2. $3-5k,2,3,3,4244,8,No,0,0.0688792681842829,Low
+808,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,1,3,3,6500,3,No,0,0.536938944806647,Medium
+809,Research & Development,Manager,No,Frequent travel,5. 10+ yrs,4. $10k+,4,2,2,18430,24,No,0,0.2236642238656235,Low
+811,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,1,3,3,1601,0,Yes,1,0.5036740657480671,Medium
+812,Research & Development,Laboratory Technician,No,No travel,1. Up to 1 yr,1. Under $3k,2,3,3,2694,1,No,0,0.2047486050970062,Low
+813,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,3,3149,5,No,0,0.2993698324418616,Low
+815,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,3,3,3,17639,4,No,0,0.0320301841026868,Low
+816,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,1,2,3,2319,1,Yes,1,0.8701792603171611,High
+817,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,3,3,4,11691,13,No,0,0.0203606818218257,Low
+819,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,1,1,3,5324,3,Yes,1,0.725679048561671,High
+820,Research & Development,Manager,Yes,Rare travel,5. 10+ yrs,4. $10k+,4,3,2,16752,26,No,0,0.0347586865595216,Low
+823,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,3,3,5228,9,No,0,0.0886002237251267,Low
+824,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,3,3,2700,10,No,0,0.0352152801325295,Low
+825,Research & Development,Research Director,Yes,Rare travel,5. 10+ yrs,4. $10k+,2,4,3,19246,31,Yes,1,0.102367185924365,Low
+826,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,3,4,3,2506,2,No,0,0.1644186905641767,Low
+827,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,4,3,6062,4,No,0,0.3421825018237701,Low
+828,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,2. $3-5k,3,3,2,4382,2,Yes,1,0.2745741644455917,Low
+829,Human Resources,Human Resources,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,3,3,2143,5,No,0,0.5114651171869653,Medium
+830,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,3. $5-10k,3,3,3,6162,14,No,0,0.0618011373152895,Low
+832,Research & Development,Laboratory Technician,No,Frequent travel,1. Up to 1 yr,3. $5-10k,3,1,3,5094,1,No,0,0.8110348703259184,High
+833,Research & Development,Manufacturing Director,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,4,3,2,6877,0,No,0,0.4029211484670129,Medium
+834,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,2,3,2274,1,No,0,0.3605014868216729,Low
+836,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,2. $3-5k,2,2,2,4434,9,No,0,0.3354309919127113,Low
+837,Research & Development,Healthcare Representative,No,Frequent travel,3. 3-5 yrs,3. $5-10k,1,1,2,6288,4,No,0,0.6927101298601658,Medium
+838,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,1. Under $3k,4,3,3,2553,5,No,0,0.3946068520832388,Low
+840,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,4,7654,9,Yes,1,0.0968094739953826,Low
+842,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,2,5160,9,Yes,1,0.3151666624320784,Low
+843,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,1,2,3,17159,4,No,0,0.0769655341030814,Low
+844,Research & Development,Research Director,Yes,Rare travel,4. 6-10 yrs,4. $10k+,4,3,3,12808,9,No,0,0.1641491833615195,Low
+845,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,4. $10k+,3,3,4,10221,8,No,0,0.0656118135772357,Low
+846,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,2,2,3,4779,8,No,0,0.9066789262344208,High
+847,Human Resources,Human Resources,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,3,1,3737,3,No,0,0.1970445354817491,Low
+848,Research & Development,Research Scientist,Yes,Frequent travel,4. 6-10 yrs,1. Under $3k,3,3,3,2366,8,Yes,1,0.4925420749067502,Medium
+850,Research & Development,Research Scientist,No,No travel,1. Up to 1 yr,1. Under $3k,4,4,2,1706,0,No,0,0.0184377973681799,Low
+851,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,1,2,16307,20,No,0,0.1099648044043746,Low
+852,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,2,4,2,5933,5,No,0,0.3595638515520553,Low
+854,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,1,2,3424,4,No,0,0.5122423185493561,Medium
+855,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,1,3,4037,9,No,0,0.0891052646686545,Low
+856,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,1,3,2,2559,6,No,0,0.6600250370470583,Medium
+857,Sales,Sales Executive,Yes,Rare travel,5. 10+ yrs,3. $5-10k,4,2,2,6201,18,No,0,0.1673601072499111,Low
+859,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,2,2,4403,5,No,0,0.2169450869992044,Low
+861,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,2. $3-5k,4,2,2,3761,5,No,0,0.4838564871927458,Medium
+862,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,4. $10k+,4,1,3,10934,5,No,0,0.6569364755450995,Medium
+864,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,4. $10k+,1,4,3,10761,5,No,0,0.5903707473610973,Medium
+865,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,3,2,5175,5,No,0,0.1609414430262697,Low
+867,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,4. $10k+,4,3,3,13826,9,No,0,0.1301585447413798,Low
+868,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,3. $5-10k,3,4,3,6334,1,No,0,0.2543674735262858,Low
+869,Human Resources,Human Resources,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,2,3,4936,5,No,0,0.177030830383952,Low
+872,Research & Development,Manufacturing Director,No,Rare travel,2. 2 yrs,2. $3-5k,4,4,1,4775,2,No,0,0.2299284033544119,Low
+874,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,4,1,2,2818,3,No,0,0.608263826950866,Medium
+875,Research & Development,Research Scientist,Yes,Frequent travel,2. 2 yrs,1. Under $3k,4,2,3,2515,2,No,0,0.755473330339783,High
+878,Human Resources,Human Resources,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,1,3,2342,5,No,0,0.5075543336549697,Medium
+879,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,4194,5,No,0,0.6356680181302788,Medium
+880,Research & Development,Manufacturing Director,Yes,Rare travel,5. 10+ yrs,4. $10k+,3,4,3,10685,17,No,0,0.180469546390082,Low
+881,Research & Development,Research Scientist,Yes,Frequent travel,4. 6-10 yrs,1. Under $3k,2,4,2,2022,10,Yes,1,0.85475208181341,High
+882,Research & Development,Laboratory Technician,No,No travel,3. 3-5 yrs,1. Under $3k,4,4,3,2314,3,No,0,0.1267009577213181,Low
+885,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,4,4256,5,No,0,0.7065664984925284,High
+887,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,3580,4,No,0,0.3775491170009994,Low
+888,Research & Development,Laboratory Technician,No,No travel,3. 3-5 yrs,2. $3-5k,4,1,2,3162,5,No,0,0.4195975819708845,Medium
+889,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,2,2,3,6524,10,No,0,0.4593448866918848,Medium
+893,Sales,Sales Representative,No,Rare travel,2. 2 yrs,1. Under $3k,2,2,3,2899,2,No,0,0.68029647904955,Medium
+894,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,3,2,5231,5,No,0,0.4134635760599738,Medium
+895,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,4,4,3,2356,6,No,0,0.239776585710915,Low
+896,Sales,Sales Representative,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,3,2,3,2800,3,Yes,1,0.677480585653115,Medium
+897,Sales,Sales Executive,No,Rare travel,2. 2 yrs,4. $10k+,4,1,3,11836,2,No,0,0.2498788070821688,Low
+899,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,4. $10k+,2,4,3,10903,13,No,0,0.6197444343709099,Medium
+900,Sales,Sales Representative,No,Frequent travel,3. 3-5 yrs,1. Under $3k,4,3,3,2973,5,No,0,0.5963959102089502,Medium
+901,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,4,4,3,14275,12,No,0,0.0255244935736621,Low
+902,Research & Development,Healthcare Representative,No,Frequent travel,3. 3-5 yrs,3. $5-10k,4,4,2,5562,5,No,0,0.1628396780047983,Low
+903,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,4,3,3,4537,7,No,0,0.5977615579512996,Medium
+904,Sales,Sales Executive,Yes,No travel,4. 6-10 yrs,3. $5-10k,2,1,3,7642,10,No,0,0.7348813725064274,High
+905,Research & Development,Manager,No,No travel,5. 10+ yrs,4. $10k+,1,1,3,17924,31,No,0,0.153981496183158,Low
+909,Human Resources,Human Resources,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,4,3,5204,5,No,0,0.1219650608235246,Low
+910,Human Resources,Human Resources,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,2,4,4,2277,4,No,0,0.4816720486539448,Medium
+911,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,4,1,1,2795,1,Yes,1,0.904894898186178,High
+912,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,1,3,2532,4,No,0,0.2529251720547549,Low
+913,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,1,2,3,2559,8,No,0,0.9037907243207328,High
+916,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,1,3,4908,4,No,0,0.4051015003196309,Medium
+918,Research & Development,Laboratory Technician,Yes,Frequent travel,1. Up to 1 yr,1. Under $3k,4,4,2,2380,1,Yes,1,0.7701313516577312,High
+920,Research & Development,Manufacturing Director,No,Rare travel,1. Up to 1 yr,2. $3-5k,2,1,4,4765,1,No,0,0.4268960335792858,Medium
+922,Sales,Sales Representative,No,Rare travel,2. 2 yrs,1. Under $3k,3,3,2,2044,2,Yes,1,0.4801378187994376,Medium
+923,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,4,2,2693,1,Yes,1,0.2478916686162376,Low
+924,Research & Development,Healthcare Representative,Yes,Rare travel,5. 10+ yrs,3. $5-10k,4,3,2,6586,16,No,0,0.1933910510910668,Low
+925,Sales,Sales Representative,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,4,4,2,3294,3,No,0,0.8748959197361967,High
+926,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,2,4,4171,3,Yes,1,0.2957441450736063,Low
+927,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,4,2,2,2778,7,Yes,1,0.8582019367588447,High
+930,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,3,3,3,2377,2,No,0,0.2756208164029364,Low
+932,Research & Development,Laboratory Technician,Yes,Rare travel,2. 2 yrs,1. Under $3k,1,4,1,2404,2,Yes,1,0.9201059573156471,High
+933,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,2,3,2318,1,No,0,0.2521303024229423,Low
+934,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,2,3,2008,1,No,0,0.4624508358525372,Medium
+936,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,3,3,6244,5,No,0,0.4011401283309134,Medium
+939,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,1,3,3,2799,3,No,0,0.8171396627813415,High
+940,Research & Development,Healthcare Representative,Yes,Rare travel,4. 6-10 yrs,4. $10k+,2,3,3,10552,6,No,0,0.5710219239557036,Medium
+941,Sales,Sales Representative,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,2,4,2329,7,No,0,0.6708486156297929,Medium
+942,Research & Development,Healthcare Representative,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,4,4,1,4014,10,No,0,0.1364414548379974,Low
+944,Research & Development,Laboratory Technician,No,Rare travel,5. 10+ yrs,3. $5-10k,2,1,2,7403,26,No,0,0.164290345037259,Low
+945,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,2,2259,0,No,0,0.2307855120053651,Low
+947,Sales,Sales Executive,No,No travel,4. 6-10 yrs,3. $5-10k,3,4,2,6932,9,No,0,0.0970648926816184,Low
+949,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,2,3,4678,6,No,0,0.1103199487143056,Low
+950,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,1,4,3,13582,15,No,0,0.049235326020659,Low
+951,Research & Development,Laboratory Technician,No,No travel,3. 3-5 yrs,1. Under $3k,2,3,3,2332,3,No,0,0.4642097074124559,Medium
+952,Sales,Sales Representative,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,2,3,3,2413,1,Yes,1,0.8619420322060405,High
+954,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,3. $5-10k,2,1,2,9705,1,No,0,0.7585911936213886,High
+956,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,2. $3-5k,1,3,3,4294,7,No,0,0.4057660372725595,Medium
+957,Research & Development,Laboratory Technician,Yes,Rare travel,5. 10+ yrs,2. $3-5k,1,4,3,4721,18,No,0,0.2849059261929592,Low
+958,Research & Development,Laboratory Technician,No,Rare travel,5. 10+ yrs,1. Under $3k,3,3,3,2519,11,No,0,0.0943361503192048,Low
+959,Sales,Sales Representative,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,2,4,4,2121,1,Yes,1,0.8939109247640935,High
+960,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,1,3,2973,1,Yes,1,0.8548857641552324,High
+961,Research & Development,Healthcare Representative,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,1,5855,9,No,0,0.3705122893227001,Low
+964,Research & Development,Research Scientist,Yes,Frequent travel,1. Up to 1 yr,2. $3-5k,2,4,3,3617,1,No,0,0.7360865890172509,High
+966,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,4,6725,8,No,0,0.2462151710516859,Low
+967,Sales,Sales Executive,Yes,Rare travel,5. 10+ yrs,4. $10k+,4,3,3,10325,16,Yes,1,0.2062623626750609,Low
+969,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,2,3,6949,5,No,0,0.2474661240561628,Low
+970,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,3,1,1,10609,14,Yes,1,0.8627256987172244,High
+972,Research & Development,Laboratory Technician,No,No travel,4. 6-10 yrs,2. $3-5k,2,3,2,4447,9,No,0,0.1066709573209507,Low
+974,Sales,Sales Representative,No,Frequent travel,3. 3-5 yrs,1. Under $3k,4,3,3,2157,3,No,0,0.7739296376109832,High
+975,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,3,3,4601,5,No,0,0.4645271448880546,Medium
+976,Research & Development,Manager,No,Rare travel,4. 6-10 yrs,4. $10k+,4,4,2,17099,9,No,0,0.0259127206539556,Low
+977,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,3,2479,1,Yes,1,0.3498683868207281,Low
+981,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,3,4,14852,17,No,0,0.2459924427989446,Low
+982,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,4,7264,8,No,0,0.3501246149440465,Low
+983,Sales,Sales Executive,Yes,No travel,3. 3-5 yrs,3. $5-10k,4,3,3,5666,5,No,0,0.7251104759514158,High
+984,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,7823,10,No,0,0.0332715732220507,Low
+985,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,1,3,7880,8,No,0,0.0470987451273773,Low
+986,Sales,Sales Executive,Yes,No travel,1. Up to 1 yr,4. $10k+,2,2,2,13194,1,Yes,1,0.4211922652120136,Medium
+987,Research & Development,Manufacturing Director,Yes,Frequent travel,5. 10+ yrs,3. $5-10k,3,3,4,5067,19,No,0,0.201605185709918,Low
+990,Sales,Sales Executive,No,No travel,4. 6-10 yrs,3. $5-10k,4,1,3,5079,7,No,0,0.114838182245421,Low
+991,Research & Development,Research Scientist,Yes,No travel,3. 3-5 yrs,1. Under $3k,1,3,3,2321,3,Yes,1,0.7213779766732052,High
+992,Sales,Manager,No,No travel,4. 6-10 yrs,4. $10k+,3,4,3,17444,10,No,0,0.1476772614653499,Low
+994,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,1,4,3,2404,0,Yes,1,0.8050933547105708,High
+995,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,2,3,3452,3,No,0,0.2281850287324035,Low
+996,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,4,3,2270,5,No,0,0.0675738784646388,Low
+997,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,4,4,2,17399,5,No,0,0.0243275271776168,Low
+998,Research & Development,Healthcare Representative,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,2,3,3,5488,6,No,0,0.4524409546094251,Medium
+999,Research & Development,Research Director,No,Frequent travel,5. 10+ yrs,4. $10k+,3,1,4,19419,18,No,0,0.0192416802015009,Low
+1001,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,1. Under $3k,2,3,3,2811,2,No,0,0.8698701652695155,High
+1002,Research & Development,Laboratory Technician,Yes,No travel,4. 6-10 yrs,2. $3-5k,1,4,3,3633,9,No,0,0.3001372767689282,Low
+1003,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,4,4,3,4163,9,No,0,0.388900688713659,Low
+1004,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,3,1,3,2132,5,Yes,1,0.8806242939659614,High
+1005,Research & Development,Manufacturing Director,Yes,Rare travel,5. 10+ yrs,4. $10k+,3,4,3,13973,12,No,0,0.0711475293078245,Low
+1006,Research & Development,Research Scientist,No,Frequent travel,2. 2 yrs,1. Under $3k,3,3,2,2684,2,No,0,0.3961120726835711,Low
+1007,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,4. $10k+,3,4,3,10845,8,No,0,0.0584385753112103,Low
+1009,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,3,4377,4,No,0,0.1433360130083225,Low
+1010,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,2,3,1,3743,4,Yes,1,0.7693700167960088,High
+1011,Research & Development,Manufacturing Director,No,Frequent travel,3. 3-5 yrs,2. $3-5k,1,3,3,4148,4,No,0,0.394780670276856,Low
+1012,Research & Development,Research Scientist,No,No travel,1. Up to 1 yr,1. Under $3k,4,2,3,1051,0,No,0,0.1767359900878228,Low
+1013,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,4. $10k+,3,3,3,10739,10,No,0,0.1434032901588116,Low
+1014,Research & Development,Healthcare Representative,Yes,Rare travel,5. 10+ yrs,4. $10k+,3,3,2,10388,16,No,0,0.6321595958622348,Medium
+1015,Research & Development,Research Director,Yes,Rare travel,4. 6-10 yrs,4. $10k+,1,2,2,11416,8,No,0,0.0433319817861489,Low
+1016,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,1,4,3,2600,1,Yes,1,0.8656000345295751,High
+1017,Research & Development,Laboratory Technician,No,Frequent travel,3. 3-5 yrs,1. Under $3k,2,2,3,2422,3,Yes,1,0.7012343135510326,High
+1018,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,5472,8,No,0,0.0560446689616508,Low
+1019,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,2,2,2451,4,No,0,0.836310137375127,High
+1022,Research & Development,Healthcare Representative,No,Rare travel,2. 2 yrs,2. $3-5k,3,1,3,4240,2,No,0,0.3435045531303598,Low
+1024,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,4. $10k+,3,3,3,10999,15,No,0,0.0688772724325626,Low
+1025,Research & Development,Manufacturing Director,No,Rare travel,2. 2 yrs,3. $5-10k,3,4,3,5003,2,No,0,0.1079891288052481,Low
+1026,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,4. $10k+,4,4,3,12742,21,No,0,0.0881374119937012,Low
+1027,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,1,3,4227,3,No,0,0.21043656655856,Low
+1028,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,2,2,3917,3,No,0,0.3879531005840186,Low
+1029,Sales,Manager,No,Rare travel,1. Up to 1 yr,4. $10k+,3,4,4,18303,1,No,0,0.1861246484224266,Low
+1030,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,1,3,2380,1,No,0,0.5193057165385923,Medium
+1032,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,4. $10k+,4,3,3,13726,5,No,0,0.3243751921144455,Low
+1033,Research & Development,Healthcare Representative,No,Rare travel,1. Up to 1 yr,2. $3-5k,2,1,1,4777,1,Yes,1,0.8337008972769903,High
+1034,Research & Development,Healthcare Representative,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,2,3,3,6385,8,No,0,0.4394653916965342,Medium
+1035,Research & Development,Research Director,No,No travel,5. 10+ yrs,4. $10k+,3,2,3,19973,21,No,0,0.0064038773919677,Low
+1036,Sales,Sales Executive,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,4,2,3,6861,1,No,0,0.6957395954696131,Medium
+1037,Sales,Sales Executive,No,No travel,2. 2 yrs,2. $3-5k,1,2,3,4969,2,Yes,1,0.6990729413313137,Medium
+1038,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,4,1,3,19845,32,Yes,1,0.0276051863196711,Low
+1039,Sales,Sales Executive,Yes,Rare travel,5. 10+ yrs,4. $10k+,4,4,3,13320,12,No,0,0.3345803358450391,Low
+1040,Sales,Sales Executive,No,No travel,5. 10+ yrs,3. $5-10k,3,4,3,6347,18,No,0,0.0092038760612383,Low
+1042,Research & Development,Laboratory Technician,No,Rare travel,5. 10+ yrs,1. Under $3k,1,3,3,2743,17,Yes,1,0.623822277944466,Medium
+1043,Research & Development,Manufacturing Director,Yes,Frequent travel,5. 10+ yrs,4. $10k+,1,4,3,10880,21,No,0,0.5014146715732463,Medium
+1044,Sales,Sales Representative,No,No travel,2. 2 yrs,1. Under $3k,4,2,2,2342,2,No,0,0.5511843312866421,Medium
+1045,Sales,Manager,No,Rare travel,4. 6-10 yrs,4. $10k+,4,4,4,17650,9,No,0,0.0352712279412527,Low
+1046,Research & Development,Laboratory Technician,No,No travel,4. 6-10 yrs,2. $3-5k,3,4,3,4025,8,No,0,0.6616536964219115,Medium
+1047,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,4,2,2,9725,15,No,0,0.0507660605683753,Low
+1048,Sales,Manager,Yes,Rare travel,4. 6-10 yrs,4. $10k+,4,2,1,11904,6,No,0,0.670386570714395,Medium
+1049,Human Resources,Human Resources,No,Rare travel,4. 6-10 yrs,1. Under $3k,2,2,3,2177,6,No,0,0.6745074095790754,Medium
+1050,Sales,Sales Executive,No,Frequent travel,5. 10+ yrs,3. $5-10k,2,3,3,7525,15,No,0,0.3585976496990706,Low
+1052,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,2. $3-5k,3,1,2,4834,1,Yes,1,0.6439898233948148,Medium
+1053,Research & Development,Research Scientist,Yes,Frequent travel,3. 3-5 yrs,1. Under $3k,1,1,3,2042,3,Yes,1,0.8976100904067155,High
+1055,Sales,Sales Representative,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,3,3,3,2220,1,No,0,0.7448164885093856,High
+1056,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,4,3,1052,1,No,0,0.5270549484799065,Medium
+1060,Research & Development,Research Scientist,No,Frequent travel,2. 2 yrs,1. Under $3k,3,3,3,2821,2,No,0,0.3501153726915598,Low
+1061,Research & Development,Research Director,Yes,Rare travel,4. 6-10 yrs,4. $10k+,3,2,2,19237,8,No,0,0.3222544177423087,Low
+1062,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,4,2,4107,4,No,0,0.2203952821873186,Low
+1066,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,2,8396,7,No,0,0.5808539553804469,Medium
+1068,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,1. Under $3k,3,1,3,2007,5,No,0,0.2128029940530364,Low
+1069,Research & Development,Research Director,No,Rare travel,2. 2 yrs,4. $10k+,4,4,3,19627,2,No,0,0.0213745031894175,Low
+1070,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,4. $10k+,3,3,3,10686,9,No,0,0.525097766639037,Medium
+1071,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,1. Under $3k,3,1,3,2942,5,No,0,0.175975063050637,Low
+1073,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,3. $5-10k,4,4,2,8858,14,No,0,0.3234252071223534,Low
+1074,Research & Development,Manager,No,No travel,4. 6-10 yrs,4. $10k+,1,3,4,16756,9,No,0,0.0818082634929891,Low
+1076,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,4. $10k+,4,3,3,10798,1,No,0,0.2966948553046899,Low
+1077,Sales,Sales Representative,Yes,Frequent travel,2. 2 yrs,1. Under $3k,4,4,3,2323,2,Yes,1,0.8205214058179578,High
+1079,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,3,2,1416,1,Yes,1,0.7871040912538634,High
+1080,Research & Development,Research Scientist,Yes,Rare travel,5. 10+ yrs,2. $3-5k,1,4,3,4615,16,No,0,0.2270622931204995,Low
+1081,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,3,1,4,2461,10,Yes,1,0.2303217444526405,Low
+1082,Research & Development,Healthcare Representative,No,No travel,4. 6-10 yrs,3. $5-10k,1,2,2,8722,10,Yes,1,0.4346599420424106,Medium
+1083,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,1,3,3955,5,No,0,0.5471828372642712,Medium
+1084,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,2,9957,6,No,0,0.2444245256965412,Low
+1085,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,2,3,3376,10,No,0,0.0845197268050599,Low
+1088,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,3. $5-10k,3,3,2,8823,19,No,0,0.0389973981335542,Low
+1092,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,4. $10k+,4,1,3,10322,11,No,0,0.5807079253747358,Medium
+1094,Research & Development,Laboratory Technician,No,No travel,3. 3-5 yrs,2. $3-5k,3,1,3,4621,3,No,0,0.1906573016337582,Low
+1096,Research & Development,Manufacturing Director,No,Frequent travel,3. 3-5 yrs,4. $10k+,2,4,3,10976,3,No,0,0.0640233451003415,Low
+1097,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,3,4,3660,8,No,0,0.0972935443614036,Low
+1098,Human Resources,Human Resources,No,Rare travel,5. 10+ yrs,4. $10k+,1,2,3,10482,20,Yes,1,0.3223090645796422,Low
+1099,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,4,3,7119,3,No,0,0.0936102926718079,Low
+1100,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,1,4,3,9582,8,Yes,1,0.6488373992679026,Medium
+1101,Research & Development,Research Scientist,No,Frequent travel,5. 10+ yrs,2. $3-5k,3,1,3,4508,13,Yes,1,0.4354809304447387,Medium
+1102,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,1,2,2207,4,No,0,0.3799982686606609,Low
+1103,Research & Development,Healthcare Representative,No,Frequent travel,4. 6-10 yrs,3. $5-10k,4,1,2,7756,6,No,0,0.2407761046309904,Low
+1105,Sales,Sales Executive,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,4,4,3,6694,1,No,0,0.1881946302815904,Low
+1106,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,4,4,4,3691,7,Yes,1,0.6110274779983832,Medium
+1107,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,1,2,2377,1,Yes,1,0.7939398866106288,High
+1108,Research & Development,Research Scientist,Yes,Rare travel,2. 2 yrs,1. Under $3k,2,1,3,2313,2,Yes,1,0.9741686923699808,High
+1109,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,1,4,3,17665,22,No,0,0.1149283385690998,Low
+1111,Research & Development,Laboratory Technician,No,Frequent travel,1. Up to 1 yr,1. Under $3k,2,1,3,2596,1,Yes,1,0.770073033942997,High
+1113,Sales,Sales Executive,Yes,Frequent travel,1. Up to 1 yr,2. $3-5k,3,4,3,4728,0,Yes,1,0.5841352525607522,Medium
+1114,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,2. $3-5k,2,4,3,4302,3,No,0,0.2866993388727678,Low
+1115,Research & Development,Research Scientist,No,No travel,1. Up to 1 yr,1. Under $3k,4,3,3,2979,0,No,0,0.0357114174967195,Low
+1116,Research & Development,Manager,No,No travel,3. 3-5 yrs,4. $10k+,4,1,2,16885,5,No,0,0.0216034558529066,Low
+1117,Sales,Sales Executive,No,No travel,5. 10+ yrs,3. $5-10k,3,2,3,5593,15,No,0,0.0636843802198162,Low
+1118,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,4. $10k+,2,2,3,10445,8,No,0,0.2487567128032131,Low
+1119,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,3,8740,8,No,0,0.4475803180998535,Medium
+1120,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,4,3,3,2514,7,No,0,0.2375713843984429,Low
+1121,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,4,2,7655,9,No,0,0.014247793334519,Low
+1124,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,1,3,17465,12,No,0,0.139316716216188,Low
+1125,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,3. $5-10k,2,4,3,7351,1,No,0,0.4593050320107635,Medium
+1126,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,4. $10k+,1,3,3,10820,8,No,0,0.4002395697711524,Medium
+1127,Research & Development,Healthcare Representative,No,Frequent travel,5. 10+ yrs,4. $10k+,4,1,3,12169,18,Yes,1,0.0904098338921068,Low
+1128,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,3,3,4,19626,20,No,0,0.0535895227354531,Low
+1131,Research & Development,Research Scientist,Yes,Rare travel,2. 2 yrs,1. Under $3k,2,4,4,2070,2,No,0,0.6112671351817289,Medium
+1132,Research & Development,Laboratory Technician,No,No travel,3. 3-5 yrs,3. $5-10k,2,3,2,6782,5,No,0,0.4366563248044486,Medium
+1133,Research & Development,Manufacturing Director,No,No travel,5. 10+ yrs,3. $5-10k,4,1,3,7779,11,No,0,0.0860856725529791,Low
+1135,Sales,Sales Representative,No,Frequent travel,2. 2 yrs,1. Under $3k,4,3,3,2791,2,No,0,0.4917890245033952,Medium
+1136,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,1,1,3201,5,No,0,0.5405825868403813,Medium
+1137,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,2. $3-5k,4,4,3,4968,5,No,0,0.2067138171313772,Low
+1138,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,4. $10k+,2,4,3,13120,9,No,0,0.2665541499126915,Low
+1140,Research & Development,Manufacturing Director,No,Frequent travel,3. 3-5 yrs,2. $3-5k,3,4,2,4033,3,No,0,0.2233449548495814,Low
+1143,Research & Development,Research Scientist,No,Frequent travel,4. 6-10 yrs,2. $3-5k,2,4,2,3291,7,No,0,0.1409560230294016,Low
+1148,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,2. $3-5k,4,2,3,4272,1,No,0,0.7716550206565272,High
+1150,Research & Development,Manufacturing Director,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,2,5056,10,No,0,0.3927447901807716,Low
+1152,Human Resources,Human Resources,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,3,4,2844,7,No,0,0.1509994023962933,Low
+1154,Research & Development,Research Scientist,Yes,Frequent travel,3. 3-5 yrs,1. Under $3k,3,3,3,2703,3,No,0,0.6229889943049329,Medium
+1156,Research & Development,Laboratory Technician,No,No travel,1. Up to 1 yr,1. Under $3k,3,3,3,1904,0,Yes,1,0.3352836865882093,Low
+1157,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,1,1,3,8224,5,Yes,1,0.8247914215690885,High
+1158,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,2. $3-5k,4,2,3,4766,1,No,0,0.775854947008326,High
+1160,Research & Development,Laboratory Technician,No,Frequent travel,2. 2 yrs,1. Under $3k,3,3,2,2610,2,Yes,1,0.5368376116008593,Medium
+1161,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,3,5731,6,No,0,0.2066762668680848,Low
+1162,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,4,3,2539,4,No,0,0.2792753366797278,Low
+1163,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,2,2,5714,6,No,0,0.3256900978121944,Low
+1164,Human Resources,Human Resources,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,3,1,4323,5,No,0,0.5536451504138787,Medium
+1165,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,1,4,1,7336,11,Yes,1,0.2905768935085168,Low
+1166,Research & Development,Research Director,No,Frequent travel,5. 10+ yrs,4. $10k+,3,2,2,13499,18,No,0,0.103991239073579,Low
+1167,Sales,Sales Executive,Yes,Frequent travel,5. 10+ yrs,4. $10k+,1,3,2,13758,21,Yes,1,0.8783865962977647,High
+1171,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,2,4,5155,6,No,0,0.5230257833485706,Medium
+1172,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,4,3,2258,8,No,0,0.444803674883157,Medium
+1173,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,4,3,3597,4,No,0,0.6441534193088236,Medium
+1175,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,4,3,2,2515,1,Yes,1,0.7335816323056623,High
+1177,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,1,3,4420,8,No,0,0.0974309747191109,Low
+1179,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,3,6578,10,No,0,0.3260828072386209,Low
+1180,Research & Development,Research Scientist,Yes,Frequent travel,1. Up to 1 yr,2. $3-5k,4,3,1,4422,1,No,0,0.8730853507116685,High
+1182,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,4. $10k+,2,3,4,10274,7,No,0,0.0901672424998181,Low
+1184,Research & Development,Healthcare Representative,No,Frequent travel,5. 10+ yrs,3. $5-10k,1,4,3,5343,13,No,0,0.1405718409076914,Low
+1185,Research & Development,Laboratory Technician,No,Frequent travel,2. 2 yrs,1. Under $3k,4,4,4,2376,2,No,0,0.4601257747669536,Medium
+1188,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,1,2,5346,4,Yes,1,0.9093184899831566,High
+1190,Sales,Sales Representative,No,No travel,1. Up to 1 yr,1. Under $3k,1,3,3,2827,1,No,0,0.2368279258993668,Low
+1191,Research & Development,Manager,No,Rare travel,3. 3-5 yrs,4. $10k+,1,4,3,19943,5,No,0,0.1325360915725925,Low
+1192,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,2,3,3131,10,No,0,0.0959399242547482,Low
+1193,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,3,3,2552,1,No,0,0.334884287728384,Low
+1195,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,1,2,4477,3,No,0,0.6916711530388128,Medium
+1196,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,3. $5-10k,4,4,2,6474,14,No,0,0.0765844374116703,Low
+1198,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,2. $3-5k,3,1,2,3033,2,No,0,0.7835827595959987,High
+1200,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,3,3,3,2936,6,Yes,1,0.3148892241046558,Low
+1201,Research & Development,Manager,No,Rare travel,4. 6-10 yrs,4. $10k+,3,4,3,18606,7,No,0,0.01193379937428,Low
+1202,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,4,2,2,2168,5,No,0,0.7892170065714927,High
+1203,Research & Development,Research Scientist,Yes,Frequent travel,1. Up to 1 yr,1. Under $3k,4,3,3,2853,0,Yes,1,0.622240267496519,Medium
+1204,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,1,3,3,17048,26,No,0,0.7076607914337351,High
+1206,Research & Development,Research Scientist,No,No travel,1. Up to 1 yr,1. Under $3k,3,4,3,2290,0,No,0,0.2308737121031777,Low
+1207,Human Resources,Human Resources,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,2,3,3600,5,No,0,0.2194821237777494,Low
+1210,Research & Development,Research Scientist,No,No travel,1. Up to 1 yr,1. Under $3k,1,1,1,2107,1,Yes,1,0.7487330475589176,High
+1211,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,4115,4,No,0,0.2869501044794616,Low
+1212,Sales,Sales Executive,No,Frequent travel,1. Up to 1 yr,2. $3-5k,2,2,3,4327,0,No,0,0.3840344075005883,Low
+1215,Research & Development,Manager,No,Frequent travel,2. 2 yrs,4. $10k+,1,4,3,17856,2,No,0,0.0257702907052695,Low
+1216,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,4,3,3196,6,No,0,0.3391799038622076,Low
+1217,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,2,4,3,19081,4,No,0,0.0578745766169738,Low
+1218,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,3,8966,7,No,0,0.1873686794971752,Low
+1219,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,4,1,2210,1,Yes,1,0.4771952121783715,Medium
+1220,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,2. $3-5k,3,2,2,4539,10,No,0,0.5259797592737921,Medium
+1221,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,3,3,2741,7,No,0,0.219285912641133,Low
+1224,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,3,2,3491,10,No,0,0.1321602714846085,Low
+1225,Research & Development,Research Scientist,No,Rare travel,5. 10+ yrs,2. $3-5k,4,4,3,4541,20,No,0,0.1300448540872705,Low
+1226,Sales,Sales Representative,No,Rare travel,2. 2 yrs,1. Under $3k,4,3,3,2678,2,No,0,0.5704999790542686,Medium
+1228,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,2,7379,6,No,0,0.0377203068403516,Low
+1231,Human Resources,Human Resources,No,No travel,3. 3-5 yrs,3. $5-10k,1,4,4,6272,4,No,0,0.0914453719833616,Low
+1233,Sales,Sales Executive,Yes,Rare travel,5. 10+ yrs,3. $5-10k,4,2,3,5220,11,No,0,0.2545183458876968,Low
+1234,Research & Development,Laboratory Technician,No,Frequent travel,2. 2 yrs,1. Under $3k,2,3,3,2743,2,No,0,0.6716836628357183,Medium
+1235,Research & Development,Research Scientist,Yes,Frequent travel,4. 6-10 yrs,2. $3-5k,3,4,3,4998,8,No,0,0.2671544002847755,Low
+1237,Research & Development,Manufacturing Director,Yes,Rare travel,4. 6-10 yrs,4. $10k+,1,3,3,10252,7,No,0,0.8663039911222471,High
+1238,Research & Development,Research Scientist,No,Rare travel,5. 10+ yrs,1. Under $3k,4,1,3,2781,14,No,0,0.0636616733656575,Low
+1239,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,2,2,4,6852,5,No,0,0.8157998240732184,High
+1240,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,3,3,4950,4,No,0,0.2265945265506876,Low
+1241,Research & Development,Research Scientist,Yes,Rare travel,5. 10+ yrs,2. $3-5k,2,4,3,3579,11,No,0,0.3339144622730809,Low
+1242,Research & Development,Research Director,Yes,Frequent travel,1. Up to 1 yr,4. $10k+,1,1,3,13191,1,No,0,0.6466739972055071,Medium
+1243,Sales,Sales Executive,Yes,No travel,5. 10+ yrs,4. $10k+,4,3,2,10377,13,No,0,0.3311553126115451,Low
+1244,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,1,1,2,2235,9,No,0,0.6156872747407716,Medium
+1245,Research & Development,Manufacturing Director,No,Frequent travel,3. 3-5 yrs,4. $10k+,3,4,1,10502,5,No,0,0.0909900400196794,Low
+1246,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,4,1,3,2011,10,No,0,0.1049224074237485,Low
+1248,Research & Development,Research Scientist,Yes,No travel,1. Up to 1 yr,1. Under $3k,2,1,4,1859,1,Yes,1,0.8054873207701526,High
+1249,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,1,3,3760,3,No,0,0.0564126666940113,Low
+1250,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,4,4,3,17779,10,No,0,0.0037875581161228,Low
+1251,Research & Development,Healthcare Representative,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,2,6833,6,No,0,0.5740080109996752,Medium
+1252,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,3,6812,10,No,0,0.2465138389683489,Low
+1254,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,3,5171,6,No,0,0.201448030335898,Low
+1255,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,4,3,3,19740,8,No,0,0.0189203634393873,Low
+1256,Research & Development,Manager,No,Rare travel,1. Up to 1 yr,4. $10k+,3,1,4,18711,1,No,0,0.0623374115715918,Low
+1257,Research & Development,Research Scientist,No,Frequent travel,5. 10+ yrs,2. $3-5k,2,3,2,3692,11,No,0,0.2555515991444884,Low
+1258,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,4,2,2559,1,No,0,0.6265540180802784,Medium
+1259,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,1,3,2517,5,No,0,0.0834829822357499,Low
+1260,Research & Development,Healthcare Representative,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,3,6623,6,No,0,0.3219807911279007,Low
+1263,Research & Development,Research Director,No,Rare travel,1. Up to 1 yr,4. $10k+,4,4,4,18265,1,No,0,0.0309698532824865,Low
+1264,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,4,4,2,16124,7,No,0,0.019656298375216,Low
+1265,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,3,2,2585,1,No,0,0.3127086838201097,Low
+1267,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,2,2,3,18213,22,No,0,0.0493472552692118,Low
+1268,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,3,8380,9,No,0,0.0539825609031603,Low
+1269,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,4,2,3,2994,1,No,0,0.663834977598158,Medium
+1270,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,3,1223,1,No,0,0.107643638218616,Low
+1273,Sales,Sales Representative,Yes,Frequent travel,1. Up to 1 yr,1. Under $3k,4,3,3,1118,1,Yes,1,0.9597354652280752,High
+1275,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,4,3,2,2875,8,No,0,0.5227189503964556,Medium
+1277,Sales,Manager,Yes,Rare travel,5. 10+ yrs,4. $10k+,2,1,3,18824,24,Yes,1,0.4155969047002558,Medium
+1278,Research & Development,Healthcare Representative,Yes,No travel,5. 10+ yrs,4. $10k+,2,4,3,13577,33,No,0,0.2361986971892861,Low
+1279,Research & Development,Laboratory Technician,No,Frequent travel,2. 2 yrs,1. Under $3k,3,1,1,2625,2,Yes,1,0.9156320994179056,High
+1280,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,2,4,3,18789,11,No,0,0.0944045440700546,Low
+1281,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,4538,3,No,0,0.7620499147555266,High
+1282,Sales,Manager,Yes,Frequent travel,5. 10+ yrs,4. $10k+,2,4,2,19847,29,No,0,0.4629969372145202,Medium
+1283,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,4. $10k+,4,4,2,10512,9,No,0,0.0653603266262202,Low
+1285,Research & Development,Laboratory Technician,No,Frequent travel,5. 10+ yrs,2. $3-5k,2,3,4,4444,11,No,0,0.3154937308871728,Low
+1286,Research & Development,Laboratory Technician,Yes,Frequent travel,3. 3-5 yrs,1. Under $3k,3,4,2,2154,4,No,0,0.7141465234116793,High
+1288,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,1,3,2,19190,25,No,0,0.0279376479156704,Low
+1289,Human Resources,Human Resources,No,Frequent travel,4. 6-10 yrs,2. $3-5k,2,3,4,4490,10,No,0,0.1005197906556256,Low
+1291,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,3,3,3506,3,No,0,0.5148858831940782,Medium
+1292,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,2,2,3,2372,1,No,0,0.6586112710805493,Medium
+1293,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,4,4,4,10231,21,No,0,0.319966090130698,Low
+1294,Research & Development,Manufacturing Director,Yes,Rare travel,5. 10+ yrs,3. $5-10k,2,3,3,5410,16,No,0,0.3059346373609544,Low
+1295,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,1,3,7978,10,Yes,1,0.0585752540922408,Low
+1296,Research & Development,Laboratory Technician,Yes,Frequent travel,2. 2 yrs,2. $3-5k,4,4,3,3867,2,No,0,0.8134829384799789,High
+1297,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,1. Under $3k,3,2,2,2838,7,No,0,0.8003312728375238,High
+1298,Research & Development,Manufacturing Director,Yes,No travel,4. 6-10 yrs,2. $3-5k,3,3,3,4695,8,No,0,0.1646430680316253,Low
+1299,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,3,2,3,3339,7,Yes,1,0.8514130843232018,High
+1301,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,4,2,2080,3,No,0,0.6405261605329933,Medium
+1303,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,2,4,2,2096,2,No,0,0.2358488357282298,Low
+1304,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,4,6209,10,No,0,0.0146656629250771,Low
+1306,Research & Development,Manager,No,Frequent travel,1. Up to 1 yr,4. $10k+,2,2,3,18061,0,No,0,0.2317452290285863,Low
+1307,Research & Development,Manager,Yes,Rare travel,5. 10+ yrs,4. $10k+,2,3,3,17123,19,No,0,0.7100076305031746,High
+1308,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,3,1,3,2372,2,No,0,0.3059132090717656,Low
+1309,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,4,3,4883,10,Yes,1,0.1100504864893237,Low
+1310,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,3904,5,Yes,1,0.3929842170821135,Low
+1311,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,1,3,4627,9,No,0,0.7442155530580993,High
+1312,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,3,7094,7,No,0,0.1478278179152148,Low
+1314,Human Resources,Human Resources,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,4,4,3423,7,No,0,0.3371990106592764,Low
+1315,Research & Development,Laboratory Technician,No,No travel,4. 6-10 yrs,3. $5-10k,4,3,3,6674,9,No,0,0.0953970959132387,Low
+1317,Research & Development,Research Director,Yes,Rare travel,3. 3-5 yrs,4. $10k+,1,4,3,16880,3,No,0,0.4366108403420525,Medium
+1318,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,2,4,3,9094,5,Yes,1,0.8555788272169648,High
+1319,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,2,2,2,8446,8,Yes,1,0.8783673280012163,High
+1321,Research & Development,Manager,Yes,Rare travel,4. 6-10 yrs,4. $10k+,1,2,3,11916,9,No,0,0.1824167958629639,Low
+1322,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,1,3,4534,8,No,0,0.1440817240771828,Low
+1324,Sales,Sales Executive,Yes,No travel,4. 6-10 yrs,3. $5-10k,3,4,2,9852,10,No,0,0.2404005070102282,Low
+1329,Sales,Sales Executive,No,No travel,5. 10+ yrs,3. $5-10k,2,3,3,6151,19,No,0,0.7188979444128206,High
+1331,Sales,Sales Representative,Yes,Frequent travel,3. 3-5 yrs,1. Under $3k,2,4,4,2302,3,Yes,1,0.9020995316778307,High
+1333,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,1,4,2362,3,Yes,1,0.51542320399461,Medium
+1334,Research & Development,Manager,Yes,No travel,5. 10+ yrs,4. $10k+,3,3,2,17861,20,No,0,0.0388391513194696,Low
+1336,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,4,3,19187,19,No,0,0.0337484482068336,Low
+1338,Human Resources,Manager,No,Rare travel,4. 6-10 yrs,4. $10k+,2,4,3,19717,7,No,0,0.1365912194676646,Low
+1340,Research & Development,Research Scientist,No,No travel,3. 3-5 yrs,2. $3-5k,3,3,3,3544,4,No,0,0.324077076090174,Low
+1344,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,2,8500,9,No,0,0.0434408472980698,Low
+1346,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,3,3,4661,9,No,0,0.1254879884290698,Low
+1349,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,2. $3-5k,1,3,3,4103,9,No,0,0.2705180410062919,Low
+1350,Research & Development,Research Scientist,Yes,Frequent travel,4. 6-10 yrs,2. $3-5k,3,3,3,4249,9,No,0,0.6494160707120515,Medium
+1352,Human Resources,Manager,Yes,Rare travel,5. 10+ yrs,4. $10k+,2,3,3,14026,33,No,0,0.0597519754202782,Low
+1355,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,2,3,6893,7,No,0,0.1743854843129349,Low
+1356,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,4,6125,10,No,0,0.3667127267799224,Low
+1358,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,4,2,3669,3,No,0,0.1117751529837969,Low
+1360,Research & Development,Manufacturing Director,Yes,Rare travel,4. 6-10 yrs,4. $10k+,1,3,2,10008,10,Yes,1,0.5606641837977885,Medium
+1361,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,2,3,2387,4,No,0,0.2560171723282142,Low
+1362,Sales,Sales Executive,No,Frequent travel,5. 10+ yrs,2. $3-5k,1,1,2,4639,15,No,0,0.526402487656992,Medium
+1363,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,7898,10,No,0,0.0359615849855602,Low
+1364,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,3,3,2534,1,No,0,0.4278302891800751,Medium
+1367,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,4. $10k+,2,4,2,13142,5,No,0,0.347596564583316,Low
+1368,Research & Development,Laboratory Technician,No,No travel,1. Up to 1 yr,1. Under $3k,4,4,4,1611,0,No,0,0.0622669467996887,Low
+1369,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,5363,9,No,0,0.1752615046666409,Low
+1371,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,4,4,3,5071,6,No,0,0.4473793198300074,Medium
+1372,Sales,Sales Executive,Yes,Rare travel,5. 10+ yrs,4. $10k+,3,1,2,13695,19,Yes,1,0.6112276023109172,Medium
+1373,Research & Development,Manufacturing Director,Yes,Rare travel,5. 10+ yrs,4. $10k+,2,4,3,13402,19,No,0,0.6355282207319429,Medium
+1374,Research & Development,Research Scientist,No,No travel,3. 3-5 yrs,1. Under $3k,3,1,3,2029,5,No,0,0.3639462706268764,Low
+1375,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,3. $5-10k,3,2,3,6377,12,No,0,0.1911340892942261,Low
+1377,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,2,3,5429,8,No,0,0.6368424304473896,Medium
+1379,Sales,Sales Representative,No,Frequent travel,1. Up to 1 yr,1. Under $3k,4,3,4,2785,1,Yes,1,0.781649501055452,High
+1380,Sales,Sales Executive,Yes,Frequent travel,3. 3-5 yrs,2. $3-5k,3,4,2,4614,4,Yes,1,0.7462550189999927,High
+1382,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,1. Under $3k,3,4,3,2610,4,No,0,0.0378031990691548,Low
+1383,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,3. $5-10k,4,3,4,6687,14,No,0,0.1133633234958653,Low
+1387,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,4724,5,No,0,0.5817479482449851,Medium
+1389,Research & Development,Manufacturing Director,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,2,6179,10,Yes,1,0.2000358667284132,Low
+1390,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,1,4,6120,5,No,0,0.5007615667527034,Medium
+1391,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,4. $10k+,2,2,3,10596,4,No,0,0.655420816514001,Medium
+1392,Research & Development,Research Scientist,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,4,4,2,5467,6,No,0,0.503793906945731,Medium
+1394,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,3,3,3,2996,6,No,0,0.6224634752173525,Medium
+1395,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,3. $5-10k,4,2,4,9998,5,No,0,0.496621181556847,Medium
+1396,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,2,3,2,4078,3,No,0,0.5516599506182462,Medium
+1397,Research & Development,Healthcare Representative,No,No travel,4. 6-10 yrs,4. $10k+,3,3,3,10920,6,No,0,0.0493173104115759,Low
+1399,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,1,2,6232,3,No,0,0.5843118587359651,Medium
+1401,Research & Development,Manufacturing Director,Yes,Frequent travel,3. 3-5 yrs,4. $10k+,3,4,2,13247,5,No,0,0.3366988551735421,Low
+1402,Research & Development,Research Scientist,Yes,Rare travel,5. 10+ yrs,2. $3-5k,3,1,1,4081,20,No,0,0.4778483584366171,Medium
+1403,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,5769,6,No,0,0.7048976266769532,High
+1405,Research & Development,Research Scientist,Yes,Rare travel,4. 6-10 yrs,1. Under $3k,3,4,3,2394,8,Yes,1,0.6681074555084443,Medium
+1407,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,1,3,3904,4,No,0,0.4425600348698439,Medium
+1408,Human Resources,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,1,3,3,16799,20,No,0,0.0261572302338802,Low
+1409,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,3,1,2950,5,No,0,0.690534199620742,Medium
+1411,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,1,3,3629,3,No,0,0.4990547223273542,Medium
+1412,Research & Development,Manufacturing Director,No,Frequent travel,2. 2 yrs,3. $5-10k,4,3,3,9362,2,No,0,0.2363107847624322,Low
+1415,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,1,2,3229,3,No,0,0.7082892078477918,High
+1417,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,3,3,3578,7,No,0,0.1715107523136442,Low
+1419,Human Resources,Human Resources,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,2,2,7988,10,No,0,0.5301075559808783,Medium
+1420,Research & Development,Laboratory Technician,No,Frequent travel,3. 3-5 yrs,2. $3-5k,1,1,3,4284,4,Yes,1,0.879498650772605,High
+1421,Research & Development,Healthcare Representative,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,4,3,3,7553,8,Yes,1,0.7656481695515026,High
+1422,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,4,4,2,17328,20,No,0,0.0315425756705156,Low
+1423,Research & Development,Research Director,Yes,Rare travel,4. 6-10 yrs,4. $10k+,1,4,3,19701,9,No,0,0.0376307199305274,Low
+1424,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,4,2,4,14732,7,No,0,0.0020037423550631,Low
+1425,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,2,1,3,9278,5,No,0,0.7006951626938888,High
+1427,Sales,Sales Representative,No,Frequent travel,1. Up to 1 yr,1. Under $3k,3,2,3,1359,1,Yes,1,0.8642945381358983,High
+1428,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,4,3,4779,3,No,0,0.4217833529731634,Medium
+1430,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,2,1,4,16422,3,No,0,0.200021844114023,Low
+1431,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,1. Under $3k,1,4,3,2996,4,No,0,0.1767587819304298,Low
+1433,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,1,4,1261,1,Yes,1,0.4813703497843903,Medium
+1434,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,2,4,2099,5,No,0,0.5678563078168435,Medium
+1435,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,1,2,5810,10,No,0,0.4234919869860165,Medium
+1436,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,1,3,2,5647,3,No,0,0.6098837461607314,Medium
+1438,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,1,2,3420,6,No,0,0.4610683892022271,Medium
+1439,Sales,Sales Representative,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,1,3,4400,3,Yes,1,0.9441123055353884,High
+1440,Research & Development,Laboratory Technician,No,No travel,4. 6-10 yrs,2. $3-5k,3,3,1,3500,6,No,0,0.3817698165697688,Low
+1441,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,1,4,2066,3,No,0,0.2781734651987251,Low
+1443,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,3,1,4,17169,20,No,0,0.0073351323838873,Low
+1445,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,3,4162,5,No,0,0.2394130655065915,Low
+1446,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,4,2,9204,4,No,0,0.1014059550035592,Low
+1447,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,4,2,3294,5,No,0,0.4503444024784699,Medium
+1448,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,3,2,2,2127,4,No,0,0.5863218840617671,Medium
+1449,Research & Development,Laboratory Technician,No,No travel,4. 6-10 yrs,2. $3-5k,3,3,4,3975,8,No,0,0.0355600790588047,Low
+1453,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,4,1,3,10793,13,No,0,0.2673004190170164,Low
+1457,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,4. $10k+,4,1,4,10096,7,Yes,1,0.2547022183933942,Low
+1458,Research & Development,Laboratory Technician,Yes,No travel,1. Up to 1 yr,2. $3-5k,1,1,4,3646,1,Yes,1,0.8162593322570936,High
+1459,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,3. $5-10k,2,3,3,7446,10,Yes,1,0.0817673126590027,Low
+1460,Research & Development,Healthcare Representative,Yes,Rare travel,4. 6-10 yrs,4. $10k+,1,2,3,10851,7,No,0,0.3885519015953126,Low
+1461,Human Resources,Human Resources,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,4,3,2109,3,No,0,0.2686737375217968,Low
+1464,Research & Development,Laboratory Technician,Yes,Frequent travel,2. 2 yrs,2. $3-5k,4,2,1,3722,2,Yes,1,0.9166494181469048,High
+1465,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,2,4,9380,3,No,0,0.5156419710882157,Medium
+1466,Sales,Sales Executive,No,Rare travel,2. 2 yrs,3. $5-10k,1,3,3,5486,2,No,0,0.3283182662887247,Low
+1467,Human Resources,Human Resources,No,Rare travel,2. 2 yrs,1. Under $3k,3,1,3,2742,2,Yes,1,0.7295297747903083,High
+1468,Research & Development,Research Director,No,No travel,4. 6-10 yrs,4. $10k+,2,4,3,13757,9,No,0,0.0149276555125409,Low
+1469,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,1,4,3,8463,5,No,0,0.1641230836289631,Low
+1471,Research & Development,Laboratory Technician,No,No travel,3. 3-5 yrs,2. $3-5k,3,3,3,3162,5,No,0,0.2220307270650889,Low
+1472,Research & Development,Research Director,No,Rare travel,4. 6-10 yrs,4. $10k+,2,4,2,16598,9,No,0,0.0492531687753252,Low
+1473,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,1,2,6651,3,No,0,0.3375942833677248,Low
+1474,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,3,4,2345,3,No,0,0.1009215810875471,Low
+1475,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,4,2,3420,5,No,0,0.3052094144918115,Low
+1477,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,2. $3-5k,1,4,3,4373,4,No,0,0.3194582711207544,Low
+1478,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,2. $3-5k,1,4,3,4759,13,No,0,0.190044968276557,Low
+1479,Sales,Sales Executive,No,Rare travel,2. 2 yrs,3. $5-10k,3,4,2,5301,2,No,0,0.2778519527938387,Low
+1480,Research & Development,Laboratory Technician,No,Frequent travel,5. 10+ yrs,2. $3-5k,4,1,3,3673,12,No,0,0.5184435061196364,Medium
+1481,Sales,Sales Executive,No,Frequent travel,1. Up to 1 yr,2. $3-5k,3,1,2,4768,1,No,0,0.6406414330957176,Medium
+1482,Research & Development,Research Scientist,No,No travel,1. Up to 1 yr,1. Under $3k,3,3,2,1274,1,No,0,0.2988772658771316,Low
+1483,Research & Development,Research Scientist,No,Rare travel,5. 10+ yrs,2. $3-5k,3,2,2,4900,12,No,0,0.0441159021173905,Low
+1484,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,4. $10k+,2,3,3,10466,8,No,0,0.0186318088987861,Low
+1485,Research & Development,Research Director,No,Frequent travel,5. 10+ yrs,4. $10k+,1,2,2,17007,14,No,0,0.1522448868098821,Low
+1486,Sales,Sales Representative,No,Frequent travel,3. 3-5 yrs,1. Under $3k,3,1,4,2909,3,Yes,1,0.6885969990538235,Medium
+1487,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,3. $5-10k,2,1,1,5765,5,Yes,1,0.944364884705728,High
+1489,Sales,Sales Executive,Yes,Rare travel,5. 10+ yrs,2. $3-5k,2,1,4,4599,15,Yes,1,0.8702273748830338,High
+1492,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,3,2404,1,No,0,0.4920958076381359,Medium
+1494,Research & Development,Laboratory Technician,Yes,Frequent travel,1. Up to 1 yr,2. $3-5k,1,2,2,3172,0,Yes,1,0.9706346291973208,High
+1495,Sales,Sales Representative,No,No travel,1. Up to 1 yr,1. Under $3k,2,4,3,2033,1,No,0,0.3860883868128871,Low
+1496,Research & Development,Manufacturing Director,Yes,Frequent travel,2. 2 yrs,4. $10k+,3,2,2,10209,2,No,0,0.8384699306801943,High
+1497,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,3,8620,10,No,0,0.1172640648642153,Low
+1499,Human Resources,Human Resources,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,3,4,2064,5,No,0,0.1428207216875603,Low
+1501,Research & Development,Healthcare Representative,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,3,4035,3,No,0,0.3791624943827562,Low
+1502,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,1,3,3838,5,No,0,0.7912158172230804,High
+1503,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,3,2,4591,5,No,0,0.5718056449866273,Medium
+1504,Research & Development,Laboratory Technician,No,Frequent travel,1. Up to 1 yr,1. Under $3k,1,3,2,2561,0,Yes,1,0.8628482395754883,High
+1506,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,1,1,1563,1,No,0,0.4556426555113527,Medium
+1507,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,2. $3-5k,1,3,3,4898,4,No,0,0.4317517012191025,Medium
+1509,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,4789,3,No,0,0.4834172508705974,Medium
+1513,Research & Development,Laboratory Technician,No,Frequent travel,3. 3-5 yrs,2. $3-5k,2,4,3,3180,3,No,0,0.1717479737310696,Low
+1514,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,3,2,6549,8,No,0,0.3938512717471489,Low
+1515,Research & Development,Healthcare Representative,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,3,4,3,6388,0,No,0,0.2592837798740488,Low
+1516,Research & Development,Manager,No,Rare travel,3. 3-5 yrs,4. $10k+,4,3,4,11244,5,No,0,0.03750594365952,Low
+1520,Research & Development,Manager,No,Frequent travel,5. 10+ yrs,4. $10k+,4,2,3,16032,14,No,0,0.0274131038265804,Low
+1522,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,1,1,1,2362,9,Yes,1,0.6162793185360403,Medium
+1523,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,1,4,4,16328,20,No,0,0.1703024689134985,Low
+1525,Research & Development,Manufacturing Director,No,Rare travel,2. 2 yrs,3. $5-10k,2,2,3,8376,2,No,0,0.220200013750738,Low
+1527,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,2,3,4,16606,13,No,0,0.0930928977191741,Low
+1529,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,3. $5-10k,2,4,1,8606,11,No,0,0.1591078738167632,Low
+1533,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,1,3,2272,4,No,0,0.6019309309120839,Medium
+1534,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,4,1,2018,5,Yes,1,0.4771401585804168,Medium
+1535,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,3,7083,10,No,0,0.8088894867351605,High
+1537,Research & Development,Research Scientist,No,Frequent travel,4. 6-10 yrs,2. $3-5k,3,4,1,4084,7,Yes,1,0.5784187919586032,Medium
+1539,Research & Development,Research Director,Yes,Frequent travel,5. 10+ yrs,4. $10k+,4,3,3,14411,32,No,0,0.7260060848339623,High
+1541,Sales,Sales Representative,Yes,Rare travel,5. 10+ yrs,1. Under $3k,3,2,3,2308,11,No,0,0.8046971408176514,High
+1542,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,2. $3-5k,2,3,3,4841,1,No,0,0.5442355895771368,Medium
+1543,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,1,3,4285,10,No,0,0.1917435861305916,Low
+1544,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,3,9715,7,No,0,0.1412610471773738,Low
+1545,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,4,3,4320,5,No,0,0.1959037365596234,Low
+1546,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,4,3,2132,5,No,0,0.1518199518151985,Low
+1547,Research & Development,Healthcare Representative,Yes,Frequent travel,5. 10+ yrs,4. $10k+,4,4,1,10124,20,No,0,0.5219725471344142,Medium
+1548,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,1,4,5473,8,No,0,0.6552876828505901,Medium
+1549,Research & Development,Laboratory Technician,Yes,Rare travel,5. 10+ yrs,3. $5-10k,3,2,3,5207,15,No,0,0.5631328778702906,Medium
+1550,Human Resources,Manager,Yes,Rare travel,5. 10+ yrs,4. $10k+,4,3,3,16437,21,No,0,0.2507875051739103,Low
+1551,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,3,3,2296,1,No,0,0.6530941048212223,Medium
+1552,Research & Development,Healthcare Representative,Yes,No travel,2. 2 yrs,2. $3-5k,4,4,3,4069,2,No,0,0.3378243711189238,Low
+1553,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,1,3,7441,10,No,0,0.2831534556454503,Low
+1554,Sales,Sales Representative,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,2,3,2430,5,No,0,0.5116117388123206,Medium
+1555,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,4,3,5878,7,No,0,0.2444352736120149,Low
+1556,Sales,Sales Representative,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,2,2644,3,No,0,0.7105476678268001,High
+1557,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,3,6439,8,No,0,0.3669930254099767,Low
+1558,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,3,2,2451,1,No,0,0.2504198430476844,Low
+1560,Sales,Sales Executive,No,Rare travel,2. 2 yrs,3. $5-10k,1,1,1,6392,2,No,0,0.4054963793806689,Medium
+1562,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,2,3,9714,10,Yes,1,0.3329614501917676,Low
+1563,Human Resources,Human Resources,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,3,3,6077,6,No,0,0.5422384784282369,Medium
+1564,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,4,3,2450,3,No,0,0.5161601361471255,Medium
+1568,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,2,3,3,9250,4,No,0,0.6054115098397693,Medium
+1569,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,1,1,3,2074,1,Yes,1,0.8259874212555621,High
+1572,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,4. $10k+,4,3,3,10169,33,Yes,1,0.0100918563083474,Low
+1573,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,3,3,4855,5,Yes,1,0.069630372585132,Low
+1574,Research & Development,Research Scientist,No,No travel,4. 6-10 yrs,2. $3-5k,1,4,2,4087,6,No,0,0.2167351404457151,Low
+1576,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,1,3,2,2367,8,No,0,0.6970087032429588,Medium
+1577,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,1,1,2972,1,No,0,0.4272777032068001,Medium
+1578,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,4,3,3,19586,36,No,0,0.0219074180217206,Low
+1580,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,3. $5-10k,4,2,2,5484,2,No,0,0.2479304302174293,Low
+1581,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,1,3,2061,1,No,0,0.2780026323098478,Low
+1582,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,3,3,9924,9,No,0,0.2099398853873776,Low
+1583,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,2,4,4198,3,No,0,0.5059441076330633,Medium
+1585,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,3. $5-10k,3,2,3,6815,1,No,0,0.3495954216803421,Low
+1586,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,1,2,3,4723,10,No,0,0.5125015088090402,Medium
+1587,Research & Development,Healthcare Representative,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,3,1,3,6142,5,No,0,0.6150091825319364,Medium
+1588,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,3,8237,7,No,0,0.2456166558524884,Low
+1590,Research & Development,Healthcare Representative,No,Frequent travel,4. 6-10 yrs,3. $5-10k,4,1,4,8853,6,No,0,0.1061702925043132,Low
+1591,Sales,Manager,Yes,Rare travel,1. Up to 1 yr,4. $10k+,3,3,3,19331,1,No,0,0.3113326065780369,Low
+1592,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,3,4,3,2073,2,No,0,0.191616817767339,Low
+1594,Research & Development,Laboratory Technician,Yes,Frequent travel,3. 3-5 yrs,3. $5-10k,1,1,3,5562,3,No,0,0.8044325192918055,High
+1595,Research & Development,Manager,No,Rare travel,1. Up to 1 yr,4. $10k+,4,4,3,19613,1,No,0,0.053771450179742,Low
+1596,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,2,2,3407,10,No,0,0.1937102153473419,Low
+1597,Research & Development,Healthcare Representative,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,4,2,5063,8,No,0,0.7256158982209754,High
+1598,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,4,3,4639,5,No,0,0.3217187291101935,Low
+1599,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,2,4,3,4876,6,No,0,0.5794385788484623,Medium
+1601,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,3,2,2690,1,No,0,0.2006169256838618,Low
+1602,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,1,4,1,17567,26,No,0,0.0246609603193431,Low
+1604,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,2,3,3,2408,1,Yes,1,0.6568879254951149,Medium
+1605,Research & Development,Research Scientist,Yes,No travel,3. 3-5 yrs,1. Under $3k,3,2,2,2814,4,No,0,0.8323452355731693,High
+1606,Research & Development,Healthcare Representative,Yes,Frequent travel,5. 10+ yrs,4. $10k+,3,2,3,11245,30,No,0,0.5978018909478617,Medium
+1607,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,2,3,3312,3,No,0,0.0403797740472341,Low
+1608,Research & Development,Research Director,Yes,Rare travel,5. 10+ yrs,4. $10k+,4,2,2,19049,22,No,0,0.0368287245657357,Low
+1609,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,2,2,2,2141,6,No,0,0.3619196303337344,Low
+1611,Research & Development,Laboratory Technician,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,3,5769,10,No,0,0.825190091625758,High
+1612,Sales,Sales Executive,No,No travel,4. 6-10 yrs,2. $3-5k,1,1,3,4385,10,No,0,0.7239755116027572,High
+1613,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,3. $5-10k,1,4,3,5332,5,No,0,0.4478895105920812,Medium
+1614,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,3,3,4663,3,No,0,0.6504109537484681,Medium
+1615,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,2. $3-5k,4,3,3,4724,9,No,0,0.1120696545567652,Low
+1617,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,3,2,3211,9,No,0,0.3420493668204793,Low
+1618,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,2,3,5377,7,No,0,0.1430642290969397,Low
+1619,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,4,3,4066,7,No,0,0.1935891578203482,Low
+1621,Research & Development,Research Scientist,No,Rare travel,5. 10+ yrs,3. $5-10k,1,2,3,5208,16,No,0,0.0698717993592295,Low
+1622,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,2,2,4877,5,No,0,0.5333373101272052,Medium
+1623,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,2. $3-5k,4,3,3,3117,2,No,0,0.2035982080597438,Low
+1624,Sales,Sales Representative,Yes,Frequent travel,1. Up to 1 yr,1. Under $3k,4,2,4,1569,0,Yes,1,0.920315179368636,High
+1625,Human Resources,Manager,No,Rare travel,3. 3-5 yrs,4. $10k+,3,4,3,19658,5,No,0,0.0483748605636093,Low
+1627,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,3,3,3069,10,No,0,0.0853453052917439,Low
+1628,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,4. $10k+,3,1,3,10435,18,No,0,0.2539815874882485,Low
+1630,Research & Development,Healthcare Representative,No,No travel,5. 10+ yrs,2. $3-5k,3,3,3,4148,14,No,0,0.0096566653437044,Low
+1631,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,3,2,5768,4,No,0,0.1220208970369568,Low
+1633,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,1,1,5042,9,No,0,0.494670245316084,Medium
+1635,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,5770,10,No,0,0.0482635067809617,Low
+1638,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,3,4,4,7756,5,No,0,0.0863195339943053,Low
+1639,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,1,4,3,10306,13,Yes,1,0.4723583563595188,Medium
+1640,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,2,2,1,3936,8,No,0,0.6671451574450962,Medium
+1641,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,3,2,7945,4,No,0,0.5165306601768418,Medium
+1642,Human Resources,Human Resources,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,4,1,3,5743,10,No,0,0.6803726331415091,Medium
+1644,Research & Development,Manager,No,Frequent travel,2. 2 yrs,4. $10k+,4,3,3,15202,2,No,0,0.0765650016677049,Low
+1645,Sales,Sales Executive,Yes,Rare travel,2. 2 yrs,3. $5-10k,4,1,2,5440,2,Yes,1,0.880686728737384,High
+1646,Research & Development,Research Scientist,Yes,Frequent travel,4. 6-10 yrs,2. $3-5k,4,1,3,3760,6,No,0,0.8102678329967515,High
+1647,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,2,3,3517,3,No,0,0.4628379908915819,Medium
+1648,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,1. Under $3k,4,4,2,2580,4,No,0,0.3346413850204092,Low
+1649,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,1,1,1,2166,4,Yes,1,0.9470234892584964,High
+1650,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,3,3,5869,5,No,0,0.6317846815567857,Medium
+1651,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,1,2,3,8008,3,No,0,0.105375916428333,Low
+1653,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,4,3,5206,7,No,0,0.0137365240623332,Low
+1654,Research & Development,Manufacturing Director,No,Rare travel,3. 3-5 yrs,3. $5-10k,2,4,3,5295,5,No,0,0.2144001595310252,Low
+1655,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,2,1,3,16413,4,No,0,0.0655699815569347,Low
+1656,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,1,4,3,13269,14,No,0,0.0118869913686234,Low
+1657,Sales,Sales Representative,No,Rare travel,2. 2 yrs,1. Under $3k,3,3,3,2783,2,No,0,0.6050848738059071,Medium
+1658,Research & Development,Research Scientist,No,Rare travel,5. 10+ yrs,3. $5-10k,2,4,3,5433,11,No,0,0.09171197528109,Low
+1659,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,1,3,2013,4,No,0,0.4179758105053833,Medium
+1661,Research & Development,Healthcare Representative,Yes,Rare travel,5. 10+ yrs,4. $10k+,3,3,3,13966,15,No,0,0.0829844293552164,Low
+1662,Research & Development,Manufacturing Director,No,No travel,3. 3-5 yrs,2. $3-5k,3,4,3,4374,3,No,0,0.0766414916293579,Low
+1664,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,1,4,3,6842,5,No,0,0.0770834515669555,Low
+1665,Research & Development,Manager,No,Rare travel,4. 6-10 yrs,4. $10k+,3,2,3,17426,10,No,0,0.0103335653222168,Low
+1666,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,3,3,3,17603,14,No,0,0.0443003572763576,Low
+1667,Sales,Sales Executive,Yes,Frequent travel,5. 10+ yrs,2. $3-5k,4,4,4,4581,11,Yes,1,0.5696695763391318,Medium
+1668,Research & Development,Research Scientist,No,Frequent travel,5. 10+ yrs,2. $3-5k,4,4,4,4735,13,No,0,0.0101161427010219,Low
+1669,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,2,1,2,4187,10,No,0,0.681449301590316,Medium
+1670,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,5505,6,No,0,0.0525791052177372,Low
+1671,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,4,2,5470,9,No,0,0.0376602918829116,Low
+1673,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,1,3,5476,10,No,0,0.1905672713193091,Low
+1674,Research & Development,Laboratory Technician,Yes,Rare travel,2. 2 yrs,1. Under $3k,1,4,2,2587,2,No,0,0.814663841199507,High
+1675,Research & Development,Laboratory Technician,No,Frequent travel,3. 3-5 yrs,1. Under $3k,2,4,3,2440,4,No,0,0.6389926549859387,Medium
+1676,Sales,Manager,No,Rare travel,3. 3-5 yrs,4. $10k+,2,2,3,15972,3,No,0,0.0369704602171701,Low
+1677,Research & Development,Manager,No,Rare travel,4. 6-10 yrs,4. $10k+,3,3,3,15379,8,No,0,0.0480820508859172,Low
+1678,Sales,Sales Executive,Yes,Rare travel,2. 2 yrs,3. $5-10k,3,4,3,7082,2,No,0,0.4617594807762133,Medium
+1680,Sales,Sales Representative,No,Rare travel,2. 2 yrs,1. Under $3k,1,4,3,2728,2,No,0,0.6354558784889827,Medium
+1681,Sales,Sales Executive,Yes,No travel,4. 6-10 yrs,3. $5-10k,4,3,3,5368,6,No,0,0.3753907611172853,Low
+1682,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,1,2,5347,3,No,0,0.3452127499233027,Low
+1683,Human Resources,Human Resources,Yes,Rare travel,2. 2 yrs,2. $3-5k,4,3,3,3195,2,No,0,0.3729201065804812,Low
+1684,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,3,3989,5,Yes,1,0.7744561458798331,High
+1687,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,2. $3-5k,3,4,2,3306,0,No,0,0.2565863459882482,Low
+1689,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,2,3,7005,4,No,0,0.2069794990958758,Low
+1691,Sales,Sales Representative,Yes,Frequent travel,4. 6-10 yrs,1. Under $3k,3,4,3,2655,9,Yes,1,0.6855738225371263,Medium
+1692,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,4,3,1393,1,Yes,1,0.390616614609909,Low
+1693,Research & Development,Laboratory Technician,No,No travel,4. 6-10 yrs,1. Under $3k,4,4,3,2570,7,No,0,0.0505845549514012,Low
+1694,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,1,3,3537,4,No,0,0.851775060015158,High
+1696,Research & Development,Laboratory Technician,No,Rare travel,5. 10+ yrs,2. $3-5k,4,2,4,3986,15,No,0,0.06114822068966,Low
+1697,Research & Development,Healthcare Representative,No,Rare travel,1. Up to 1 yr,4. $10k+,4,3,4,10883,1,No,0,0.0816797859189204,Low
+1698,Research & Development,Laboratory Technician,No,Rare travel,5. 10+ yrs,1. Under $3k,2,2,3,2028,14,No,0,0.0218867327834598,Low
+1700,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,4,3,2,9525,6,No,0,0.3737767154629803,Low
+1701,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,4,2,3,2929,10,No,0,0.3933151138915615,Low
+1702,Sales,Sales Representative,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,3,2275,3,Yes,1,0.6507960064323937,Medium
+1703,Research & Development,Healthcare Representative,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,3,7879,8,No,0,0.1406893988753253,Low
+1704,Research & Development,Research Scientist,Yes,Frequent travel,3. 3-5 yrs,2. $3-5k,4,1,4,4930,5,No,0,0.5862706010766104,Medium
+1706,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,3,7847,10,No,0,0.3896245180817341,Low
+1707,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,3,3,4401,5,No,0,0.0688060059544038,Low
+1708,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,3,9241,10,No,0,0.3027722207713094,Low
+1709,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,4,3,2974,5,No,0,0.3748833507992184,Low
+1710,Sales,Sales Representative,No,Rare travel,5. 10+ yrs,2. $3-5k,4,3,2,4502,13,No,0,0.3746522014072951,Low
+1712,Research & Development,Healthcare Representative,No,No travel,5. 10+ yrs,4. $10k+,3,3,2,10748,23,No,0,0.0368655874397403,Low
+1714,Human Resources,Human Resources,No,Rare travel,1. Up to 1 yr,1. Under $3k,3,4,3,1555,1,Yes,1,0.6366995061927339,Medium
+1716,Sales,Sales Executive,No,Frequent travel,5. 10+ yrs,4. $10k+,3,3,1,12936,23,Yes,1,0.870970057976617,High
+1718,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,4,4,2305,3,No,0,0.2408569080164788,Low
+1719,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,2,4,3,16704,21,No,0,0.4530699142579701,Medium
+1720,Research & Development,Research Scientist,No,Frequent travel,3. 3-5 yrs,2. $3-5k,3,1,2,3433,5,No,0,0.6087855156336978,Medium
+1721,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,2,4,3477,5,No,0,0.1705271527666777,Low
+1722,Human Resources,Human Resources,No,No travel,3. 3-5 yrs,3. $5-10k,2,3,3,6430,3,No,0,0.359223557200739,Low
+1724,Research & Development,Manufacturing Director,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,1,2,3,6516,1,No,0,0.5758204461194774,Medium
+1725,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,2,4,3907,6,No,0,0.4122097879574092,Medium
+1727,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,3,3,5562,10,No,0,0.0820578816777153,Low
+1728,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,3,6883,7,No,0,0.049172274473853,Low
+1729,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,1. Under $3k,4,2,2,2862,10,No,0,0.1853475113443743,Low
+1731,Sales,Sales Executive,No,No travel,1. Up to 1 yr,2. $3-5k,2,3,1,4978,1,No,0,0.4387745239382298,Medium
+1732,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,4. $10k+,4,3,2,10368,10,No,0,0.2383387946058974,Low
+1733,Sales,Sales Executive,Yes,Rare travel,2. 2 yrs,3. $5-10k,1,2,3,6134,2,Yes,1,0.8128887561027363,High
+1734,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,3. $5-10k,2,1,3,6735,0,Yes,1,0.8043715205373321,High
+1735,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,3,1,3295,3,No,0,0.5533840074005008,Medium
+1736,Research & Development,Manufacturing Director,No,Frequent travel,3. 3-5 yrs,3. $5-10k,4,4,2,5238,5,No,0,0.3815503449938809,Low
+1737,Research & Development,Laboratory Technician,Yes,No travel,4. 6-10 yrs,3. $5-10k,4,4,3,6472,9,No,0,0.1730057525427729,Low
+1739,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,4,1,9610,4,No,0,0.3819458508107615,Low
+1740,Sales,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,2,2,2,19833,21,No,0,0.4170131678136255,Medium
+1744,Human Resources,Human Resources,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,3,4,9756,5,No,0,0.2205676012540591,Low
+1745,Research & Development,Research Scientist,No,Frequent travel,4. 6-10 yrs,2. $3-5k,1,4,3,4968,9,No,0,0.2217960487719033,Low
+1746,Human Resources,Human Resources,No,Frequent travel,2. 2 yrs,1. Under $3k,4,1,3,2145,2,No,0,0.4485906971253436,Medium
+1747,Human Resources,Human Resources,No,Frequent travel,3. 3-5 yrs,1. Under $3k,4,3,2,2180,4,Yes,1,0.7734647326766929,High
+1749,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,3,1,3,8346,5,No,0,0.337888466806437,Low
+1751,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,3,2,3445,6,No,0,0.1582599869750448,Low
+1752,Sales,Sales Representative,No,Rare travel,2. 2 yrs,1. Under $3k,2,2,3,2760,2,Yes,1,0.8820234438791396,High
+1753,Research & Development,Healthcare Representative,Yes,Frequent travel,3. 3-5 yrs,3. $5-10k,3,4,4,6294,3,No,0,0.3496473500690135,Low
+1754,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,3,3,7140,7,No,0,0.5342405664392377,Medium
+1755,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,4,4,3,2932,5,No,0,0.0786175629315128,Low
+1756,Sales,Sales Executive,No,No travel,5. 10+ yrs,3. $5-10k,2,4,2,5147,11,No,0,0.1796307820302368,Low
+1757,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,4,4,4507,5,No,0,0.1590326272555303,Low
+1758,Sales,Sales Executive,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,1,1,2,8564,0,Yes,1,0.9384515632124432,High
+1760,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,1. Under $3k,2,3,2,2468,6,No,0,0.5767476136902152,Medium
+1761,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,3. $5-10k,3,1,3,8161,1,Yes,1,0.2636032396610567,Low
+1762,Research & Development,Research Scientist,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,4,3,2109,1,No,0,0.5747819200146114,Medium
+1763,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,3,3,5294,7,No,0,0.062711380625456,Low
+1764,Research & Development,Research Scientist,No,No travel,4. 6-10 yrs,1. Under $3k,2,2,3,2718,7,No,0,0.123164562363212,Low
+1766,Research & Development,Healthcare Representative,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,4,2,3,5811,1,No,0,0.7283072241034695,High
+1767,Research & Development,Research Scientist,Yes,Frequent travel,1. Up to 1 yr,1. Under $3k,3,3,3,2437,1,Yes,1,0.9496633832453464,High
+1768,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,2,2,2766,5,No,0,0.2837500918544515,Low
+1770,Research & Development,Research Director,No,Rare travel,1. Up to 1 yr,4. $10k+,1,3,3,19038,1,No,0,0.0428168139241857,Low
+1771,Research & Development,Research Scientist,No,No travel,4. 6-10 yrs,2. $3-5k,2,4,2,3055,9,No,0,0.08107891178809,Low
+1772,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,3,3,2289,5,No,0,0.2008040720087932,Low
+1774,Sales,Sales Executive,Yes,No travel,5. 10+ yrs,2. $3-5k,3,4,3,4001,15,No,0,0.0556846665234673,Low
+1775,Research & Development,Manufacturing Director,Yes,No travel,3. 3-5 yrs,4. $10k+,3,1,2,12965,3,No,0,0.1065593665311088,Low
+1778,Human Resources,Human Resources,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,2,3,3539,9,No,0,0.1205064007742595,Low
+1779,Sales,Sales Executive,No,Rare travel,2. 2 yrs,3. $5-10k,4,4,3,6029,2,No,0,0.4620746886871701,Medium
+1780,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,2,3,2679,1,Yes,1,0.8042553581886764,High
+1782,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,3,3702,5,No,0,0.2387870632761571,Low
+1783,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,1,3,3,2398,1,Yes,1,0.8281932041204862,High
+1784,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,4,1,3,5468,12,No,0,0.6088518587594706,Medium
+1786,Research & Development,Manager,No,Rare travel,2. 2 yrs,4. $10k+,3,1,3,13116,2,No,0,0.4756689935519181,Medium
+1787,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,2,3,4189,5,No,0,0.5479850989214042,Medium
+1789,Research & Development,Research Director,Yes,Rare travel,2. 2 yrs,4. $10k+,4,3,3,19328,2,No,0,0.1108914473545074,Low
+1790,Research & Development,Healthcare Representative,Yes,Rare travel,5. 10+ yrs,3. $5-10k,1,4,3,8321,12,No,0,0.5275229745529314,Medium
+1792,Research & Development,Research Scientist,Yes,Frequent travel,3. 3-5 yrs,1. Under $3k,2,3,2,2342,5,Yes,1,0.4324492943381296,Medium
+1794,Human Resources,Human Resources,No,Rare travel,4. 6-10 yrs,2. $3-5k,2,3,2,4071,10,No,0,0.3505793064759912,Low
+1797,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,3,5813,10,Yes,1,0.7011151025150141,High
+1798,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,4,3,3143,10,No,0,0.2376638572742539,Low
+1799,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,4,2044,5,No,0,0.0430087631557451,Low
+1800,Research & Development,Research Director,No,Rare travel,3. 3-5 yrs,4. $10k+,3,3,3,13464,4,No,0,0.1710298895684028,Low
+1801,Sales,Sales Executive,No,No travel,2. 2 yrs,3. $5-10k,2,2,3,7991,2,No,0,0.7627677672043941,High
+1802,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,2,3377,4,No,0,0.1764086091273998,Low
+1803,Research & Development,Healthcare Representative,No,Rare travel,1. Up to 1 yr,3. $5-10k,1,2,2,5538,0,No,0,0.171143197935537,Low
+1804,Research & Development,Manufacturing Director,No,No travel,4. 6-10 yrs,3. $5-10k,4,2,3,5762,7,No,0,0.0150790587176581,Low
+1805,Human Resources,Human Resources,No,No travel,5. 10+ yrs,1. Under $3k,2,1,3,2592,11,No,0,0.0660618584501605,Low
+1807,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,3. $5-10k,1,4,2,5346,7,Yes,1,0.2550185743580086,Low
+1809,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,4,1,4213,10,Yes,1,0.0638382592865272,Low
+1812,Sales,Sales Executive,No,Frequent travel,2. 2 yrs,2. $3-5k,4,3,3,4127,2,No,0,0.1663354451641604,Low
+1813,Research & Development,Research Scientist,No,No travel,3. 3-5 yrs,1. Under $3k,3,1,2,2438,3,No,0,0.4152962612734701,Medium
+1814,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,2,2,1,6870,3,No,0,0.3248954093655676,Low
+1815,Sales,Sales Executive,Yes,Rare travel,5. 10+ yrs,4. $10k+,3,3,4,10447,22,No,0,0.4879586023791341,Medium
+1816,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,1,3,9667,7,No,0,0.3667216737514592,Low
+1818,Human Resources,Human Resources,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,2,4,3,2148,5,Yes,1,0.6482188247751439,Medium
+1821,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,4,4,8926,9,Yes,1,0.0540278767759442,Low
+1822,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,4,3,3,6513,5,No,0,0.0397199922765882,Low
+1823,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,2,3,6799,10,No,0,0.0860592576717013,Low
+1824,Sales,Manager,No,No travel,5. 10+ yrs,4. $10k+,2,2,2,16291,16,No,0,0.2099124276201585,Low
+1826,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,2,4,2705,5,No,0,0.5527467911002805,Medium
+1827,Research & Development,Manufacturing Director,Yes,Rare travel,5. 10+ yrs,4. $10k+,2,3,3,10333,22,No,0,0.6743728754094037,Medium
+1829,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,2. $3-5k,1,2,3,4448,7,No,0,0.3994691243443068,Low
+1830,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,2,6854,7,No,0,0.0551379380267787,Low
+1833,Sales,Sales Executive,No,Frequent travel,3. 3-5 yrs,3. $5-10k,1,1,3,9637,3,No,0,0.5454993677349843,Medium
+1834,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,3591,3,No,0,0.1579585772602727,Low
+1835,Sales,Sales Representative,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,2,2,5405,4,No,0,0.8282720294535005,High
+1836,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,3,3,4684,5,No,0,0.3676223835058977,Low
+1837,Research & Development,Research Director,Yes,Frequent travel,2. 2 yrs,4. $10k+,3,1,3,15787,2,No,0,0.703126816907369,High
+1839,Research & Development,Research Scientist,No,No travel,1. Up to 1 yr,1. Under $3k,3,2,1,1514,0,No,0,0.2988527392069192,Low
+1842,Human Resources,Human Resources,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,4,3,2956,1,Yes,1,0.2495614021651549,Low
+1844,Human Resources,Human Resources,Yes,Rare travel,2. 2 yrs,1. Under $3k,1,1,3,2335,2,Yes,1,0.8636331636509289,High
+1845,Sales,Sales Executive,No,No travel,4. 6-10 yrs,3. $5-10k,3,3,4,5154,8,No,0,0.0483922358409986,Low
+1847,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,2,4,3,6962,1,No,0,0.2467597076791362,Low
+1849,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,4,1,3,5675,7,No,0,0.2834483225835866,Low
+1850,Research & Development,Laboratory Technician,Yes,Frequent travel,3. 3-5 yrs,1. Under $3k,4,4,2,2379,5,No,0,0.6397797168264897,Medium
+1852,Research & Development,Laboratory Technician,No,Frequent travel,5. 10+ yrs,2. $3-5k,4,4,4,3812,11,No,0,0.2135862215190041,Low
+1853,Sales,Sales Executive,No,Frequent travel,1. Up to 1 yr,2. $3-5k,4,4,4,4648,0,No,0,0.6680835497189507,Medium
+1854,Research & Development,Research Scientist,No,No travel,4. 6-10 yrs,1. Under $3k,3,3,2,2936,6,No,0,0.2730322011862472,Low
+1856,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,1. Under $3k,3,2,3,2105,2,No,0,0.6578154013199111,Medium
+1857,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,4,2,8578,9,No,0,0.0190850761054805,Low
+1858,Human Resources,Human Resources,No,No travel,3. 3-5 yrs,1. Under $3k,4,3,3,2706,3,No,0,0.1318404085819154,Low
+1859,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,3,6384,7,No,0,0.2407832951675364,Low
+1860,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,2. $3-5k,3,4,3,3968,0,No,0,0.2948357746240138,Low
+1862,Sales,Sales Executive,Yes,Rare travel,2. 2 yrs,3. $5-10k,2,3,2,9907,2,Yes,1,0.9272157264214148,High
+1863,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,1,1,3,13225,19,No,0,0.0680326439046405,Low
+1864,Sales,Sales Representative,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,2,3,3540,9,No,0,0.4351979197618665,Medium
+1865,Human Resources,Human Resources,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,4,3,2804,1,No,0,0.4186557333317048,Medium
+1866,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,1,3,19392,16,No,0,0.1556570661918553,Low
+1867,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,2,4,3,19665,22,No,0,0.0648683549933777,Low
+1868,Research & Development,Research Scientist,Yes,Frequent travel,1. Up to 1 yr,1. Under $3k,4,4,2,2439,1,Yes,1,0.8375639869017016,High
+1869,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,2,3,3,7314,8,Yes,1,0.0421705048770589,Low
+1870,Research & Development,Research Scientist,No,Frequent travel,4. 6-10 yrs,2. $3-5k,1,4,2,4774,7,No,0,0.6197300176199777,Medium
+1871,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,2. $3-5k,4,4,3,3902,2,No,0,0.128171857076228,Low
+1873,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,2,4,2662,5,No,0,0.2025990828664904,Low
+1875,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,2,2,3,2856,1,No,0,0.4270153788886986,Medium
+1876,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,2,2,1081,1,Yes,1,0.6936995350918025,Medium
+1878,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,2,4,3,2472,1,Yes,1,0.6865615544405161,Medium
+1880,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,3,2,3,5673,10,No,0,0.7162849134494935,High
+1881,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,2. $3-5k,3,2,3,4197,10,No,0,0.3530927823526613,Low
+1882,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,3,3,9713,5,No,0,0.2001358310795027,Low
+1883,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,4,3,2062,3,No,0,0.4542735569575217,Medium
+1885,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,1,4,3,4284,5,No,0,0.3484598427012091,Low
+1886,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,2,4,3,4788,3,No,0,0.7008674052575999,High
+1888,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,2,5906,9,No,0,0.0719867583538848,Low
+1890,Human Resources,Human Resources,No,Frequent travel,4. 6-10 yrs,2. $3-5k,4,2,2,3886,10,No,0,0.4470503295338753,Medium
+1892,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,1,1,3,16823,19,No,0,0.2344681586365476,Low
+1893,Research & Development,Research Scientist,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,3,2,2,2933,1,No,0,0.723157461642104,High
+1898,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,1,2,6500,8,No,0,0.099624861190901,Low
+1900,Research & Development,Manager,No,Frequent travel,5. 10+ yrs,4. $10k+,4,4,3,17174,22,No,0,0.0359005977502878,Low
+1903,Research & Development,Healthcare Representative,No,Rare travel,2. 2 yrs,3. $5-10k,1,2,3,5033,2,No,0,0.1070681226804459,Low
+1905,Research & Development,Research Scientist,Yes,No travel,3. 3-5 yrs,1. Under $3k,1,4,3,2307,5,Yes,1,0.8461916433867709,High
+1907,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,1,3,2587,4,Yes,1,0.4886273256964488,Medium
+1908,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,2,3,1,5507,4,No,0,0.5104012167158986,Medium
+1909,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,2,3,3,4393,5,No,0,0.2324165699373572,Low
+1911,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,1,3,4,13348,13,No,0,0.1320214338061423,Low
+1912,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,3,3,6583,5,No,0,0.4267484148518657,Medium
+1915,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,4,4,2,8103,4,No,0,0.5915082353404796,Medium
+1916,Research & Development,Laboratory Technician,No,Rare travel,2. 2 yrs,2. $3-5k,3,1,2,3978,2,No,0,0.7733102482590329,High
+1918,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,1. Under $3k,4,3,3,2544,7,No,0,0.1861720832863546,Low
+1922,Research & Development,Healthcare Representative,No,Frequent travel,3. 3-5 yrs,3. $5-10k,3,2,3,5399,4,No,0,0.3549704937522186,Low
+1924,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,2,2,5487,10,No,0,0.3850134362751894,Low
+1927,Sales,Sales Executive,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,4,3,3,6834,7,No,0,0.4000296291476876,Medium
+1928,Sales,Sales Representative,No,Frequent travel,1. Up to 1 yr,1. Under $3k,1,3,3,1091,1,Yes,1,0.9035290870451432,High
+1929,Sales,Sales Executive,No,No travel,3. 3-5 yrs,3. $5-10k,3,1,3,5736,3,No,0,0.5945057527744233,Medium
+1931,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,2,2,2,2226,5,No,0,0.4179587706186511,Medium
+1932,Research & Development,Research Scientist,Yes,Frequent travel,5. 10+ yrs,3. $5-10k,4,3,3,5747,15,No,0,0.69960961636103,Medium
+1933,Sales,Sales Executive,Yes,Rare travel,2. 2 yrs,3. $5-10k,3,4,3,9854,2,Yes,1,0.7873243237914492,High
+1934,Research & Development,Research Scientist,No,No travel,4. 6-10 yrs,3. $5-10k,2,3,4,5467,8,No,0,0.0886205818925715,Low
+1935,Sales,Sales Executive,No,Rare travel,1. Up to 1 yr,3. $5-10k,1,4,3,5380,0,No,0,0.5662067529673183,Medium
+1936,Research & Development,Manufacturing Director,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,1,3,5151,10,No,0,0.4772458222987777,Medium
+1937,Research & Development,Research Scientist,Yes,Frequent travel,5. 10+ yrs,1. Under $3k,2,4,3,2133,20,No,0,0.2495188207108093,Low
+1938,Sales,Manager,Yes,Rare travel,1. Up to 1 yr,4. $10k+,4,4,2,17875,1,No,0,0.3265105619022166,Low
+1939,Research & Development,Research Scientist,Yes,Frequent travel,3. 3-5 yrs,1. Under $3k,3,1,3,2432,4,Yes,1,0.7592799771876496,High
+1940,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,4,2,4,4771,5,No,0,0.0510865821486551,Low
+1941,Research & Development,Research Director,No,Frequent travel,3. 3-5 yrs,4. $10k+,4,2,3,19161,5,No,0,0.138244343592358,Low
+1943,Sales,Sales Executive,Yes,Rare travel,1. Up to 1 yr,3. $5-10k,4,2,3,5087,0,No,0,0.5614353223540612,Medium
+1944,Human Resources,Human Resources,No,Frequent travel,1. Up to 1 yr,1. Under $3k,2,1,3,2863,1,Yes,1,0.9483180518783236,High
+1945,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,1,2,1,5561,5,No,0,0.4413513341188286,Medium
+1947,Research & Development,Research Scientist,No,No travel,3. 3-5 yrs,1. Under $3k,3,3,2,2144,5,No,0,0.1258381740451716,Low
+1948,Research & Development,Research Scientist,Yes,No travel,3. 3-5 yrs,2. $3-5k,1,3,4,3065,4,No,0,0.3848139133355785,Low
+1949,Research & Development,Laboratory Technician,No,No travel,3. 3-5 yrs,1. Under $3k,2,1,3,2810,5,No,0,0.3730054903239491,Low
+1950,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,4,1,2,9888,14,No,0,0.4618657912107474,Medium
+1951,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,2,8628,8,No,0,0.0963649679941316,Low
+1952,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,1. Under $3k,1,3,2,2867,7,No,0,0.347696314916269,Low
+1954,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,3. $5-10k,1,1,2,5373,5,No,0,0.2519062983748754,Low
+1955,Research & Development,Healthcare Representative,No,No travel,3. 3-5 yrs,3. $5-10k,4,3,3,6667,5,No,0,0.0384709943570865,Low
+1956,Research & Development,Research Scientist,No,Frequent travel,4. 6-10 yrs,3. $5-10k,1,4,3,5003,10,No,0,0.5289360072549166,Medium
+1960,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,2,2367,4,Yes,1,0.7548161495892157,High
+1961,Sales,Sales Representative,No,Rare travel,1. Up to 1 yr,1. Under $3k,1,1,2,2858,1,No,0,0.9120224043239156,High
+1962,Sales,Sales Executive,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,3,5204,10,No,0,0.25643810085068,Low
+1965,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,4,3,4105,7,No,0,0.0774011894287464,Low
+1966,Research & Development,Manufacturing Director,No,Rare travel,1. Up to 1 yr,3. $5-10k,4,4,3,9679,1,No,0,0.2622700466128261,Low
+1967,Sales,Sales Executive,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,4,1,3,5617,10,Yes,1,0.7314439887682312,High
+1968,Sales,Sales Executive,Yes,Rare travel,2. 2 yrs,4. $10k+,1,1,2,10448,2,Yes,1,0.9611875418328456,High
+1969,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,1,2,2897,4,No,0,0.1681800665480073,Low
+1970,Research & Development,Healthcare Representative,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,4,3,5968,9,No,0,0.0355365949817777,Low
+1971,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,1,3,7510,10,No,0,0.0644734348458547,Low
+1972,Human Resources,Human Resources,Yes,Frequent travel,4. 6-10 yrs,1. Under $3k,2,4,3,2991,6,No,0,0.6912960322321873,Medium
+1973,Human Resources,Manager,Yes,Rare travel,4. 6-10 yrs,4. $10k+,2,3,3,19636,10,No,0,0.3152375753560966,Low
+1974,Research & Development,Laboratory Technician,Yes,Rare travel,1. Up to 1 yr,1. Under $3k,4,4,3,1129,1,No,0,0.4553696767944488,Medium
+1975,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,1,2,3,13341,20,No,0,0.7072440995162974,High
+1976,Research & Development,Research Scientist,No,No travel,5. 10+ yrs,2. $3-5k,3,4,3,4332,20,No,0,0.0903266459658447,Low
+1979,Research & Development,Research Director,No,No travel,5. 10+ yrs,4. $10k+,3,3,4,11031,11,No,0,0.0178472714376231,Low
+1980,Research & Development,Manufacturing Director,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,1,3,3,4440,5,No,0,0.6855429064257333,Medium
+1981,Research & Development,Healthcare Representative,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,2,2,4617,4,No,0,0.4336036499887536,Medium
+1982,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,4,4,2647,5,No,0,0.1503728535561908,Low
+1985,Research & Development,Laboratory Technician,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,4,4,6323,10,No,0,0.7456749946703884,High
+1986,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,3. $5-10k,2,2,3,5677,11,No,0,0.2174359558308721,Low
+1987,Human Resources,Human Resources,No,Rare travel,2. 2 yrs,1. Under $3k,2,3,3,2187,2,No,0,0.5338178636980945,Medium
+1989,Research & Development,Laboratory Technician,No,Rare travel,5. 10+ yrs,2. $3-5k,2,4,2,3748,12,No,0,0.0903035483473387,Low
+1992,Research & Development,Laboratory Technician,Yes,Rare travel,2. 2 yrs,2. $3-5k,3,4,2,3977,2,No,0,0.6123823047297682,Medium
+1993,Research & Development,Healthcare Representative,No,Rare travel,5. 10+ yrs,3. $5-10k,3,1,3,8633,17,No,0,0.3275244302604229,Low
+1994,Research & Development,Laboratory Technician,No,No travel,1. Up to 1 yr,1. Under $3k,3,2,2,2008,1,No,0,0.2360543742358326,Low
+1995,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,2. $3-5k,2,4,3,4440,15,No,0,0.0298001637557851,Low
+1996,Sales,Sales Representative,No,Rare travel,2. 2 yrs,2. $3-5k,3,1,3,3067,2,No,0,0.4947031938186796,Medium
+1997,Research & Development,Manufacturing Director,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,1,3,5321,8,No,0,0.6479318633502951,Medium
+1998,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,3. $5-10k,1,4,2,5410,4,No,0,0.7001294017132924,High
+1999,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,4,3,2782,5,No,0,0.0671766732903247,Low
+2000,Research & Development,Research Director,No,No travel,5. 10+ yrs,4. $10k+,2,3,1,11957,13,No,0,0.0119662497671529,Low
+2003,Research & Development,Laboratory Technician,Yes,Rare travel,2. 2 yrs,1. Under $3k,3,4,3,2660,2,No,0,0.8287035258390352,High
+2007,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,4,3375,3,No,0,0.1140703244824096,Low
+2008,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,2,3,5098,10,No,0,0.0399557221614743,Low
+2009,Research & Development,Healthcare Representative,Yes,Rare travel,4. 6-10 yrs,2. $3-5k,4,2,3,4878,9,No,0,0.6073608104130236,Medium
+2010,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,1. Under $3k,2,3,3,2837,6,No,0,0.8123629877961082,High
+2012,Research & Development,Laboratory Technician,No,Rare travel,1. Up to 1 yr,1. Under $3k,4,1,2,2406,1,No,0,0.4182884238907852,Medium
+2013,Sales,Sales Representative,No,Rare travel,2. 2 yrs,1. Under $3k,2,2,3,2269,2,No,0,0.6535569290577078,Medium
+2014,Research & Development,Research Scientist,No,Rare travel,4. 6-10 yrs,2. $3-5k,4,1,3,4108,7,No,0,0.2438557054567268,Low
+2015,Research & Development,Research Director,No,Rare travel,5. 10+ yrs,4. $10k+,3,2,3,13206,18,No,0,0.0764821932384725,Low
+2016,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,4,3,3,10422,14,No,0,0.0460222047834913,Low
+2017,Research & Development,Research Director,Yes,Rare travel,5. 10+ yrs,4. $10k+,4,3,3,13744,16,No,0,0.0610163802446056,Low
+2018,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,3,1,2,4907,5,No,0,0.6725031873808586,Medium
+2019,Sales,Sales Representative,No,No travel,4. 6-10 yrs,2. $3-5k,4,1,2,3482,9,No,0,0.2084083545280694,Low
+2020,Research & Development,Research Scientist,Yes,Rare travel,3. 3-5 yrs,1. Under $3k,4,2,3,2436,4,No,0,0.6963716350624645,Medium
+2021,Sales,Sales Representative,Yes,Rare travel,2. 2 yrs,1. Under $3k,1,3,3,2380,2,No,0,0.883926446167384,High
+2022,Research & Development,Manager,No,No travel,4. 6-10 yrs,4. $10k+,4,4,2,19431,6,No,0,0.0202206690918899,Low
+2023,Sales,Sales Representative,No,Frequent travel,1. Up to 1 yr,1. Under $3k,1,4,2,1790,1,Yes,1,0.862921727280966,High
+2024,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,1,3,7644,9,No,0,0.1187118894029413,Low
+2025,Research & Development,Manufacturing Director,No,Frequent travel,3. 3-5 yrs,3. $5-10k,2,4,3,5131,4,No,0,0.0659779788276501,Low
+2026,Research & Development,Healthcare Representative,No,No travel,5. 10+ yrs,3. $5-10k,3,3,2,6306,13,No,0,0.0225601635719307,Low
+2027,Research & Development,Research Scientist,Yes,Rare travel,2. 2 yrs,2. $3-5k,4,1,4,4787,2,Yes,1,0.3701384407506436,Low
+2031,Research & Development,Manager,No,Rare travel,5. 10+ yrs,4. $10k+,3,1,2,18880,22,No,0,0.0968964140935772,Low
+2032,Research & Development,Laboratory Technician,No,Rare travel,4. 6-10 yrs,1. Under $3k,3,4,1,2339,10,Yes,1,0.5066163102142618,Medium
+2034,Research & Development,Manufacturing Director,No,Rare travel,5. 10+ yrs,4. $10k+,2,1,3,13570,20,No,0,0.0593985301897207,Low
+2035,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,3,4,3,6712,8,No,0,0.114298830586791,Low
+2036,Sales,Sales Executive,No,No travel,5. 10+ yrs,3. $5-10k,4,4,2,5406,15,No,0,0.2091520480390208,Low
+2037,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,3. $5-10k,2,3,3,8938,5,No,0,0.1257113304051296,Low
+2038,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,1,4,3,2439,4,No,0,0.3776941503858635,Low
+2040,Human Resources,Human Resources,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,4,3,3,8837,9,No,0,0.4844886318088959,Medium
+2041,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,1,3,5343,10,No,0,0.1478909546118501,Low
+2044,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,3,2,3,6728,6,Yes,1,0.2229139281895605,Low
+2045,Sales,Sales Executive,No,Rare travel,4. 6-10 yrs,3. $5-10k,4,2,2,6652,6,No,0,0.5307797381564365,Medium
+2046,Sales,Sales Executive,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,4,3,4850,5,No,0,0.3267488236118067,Low
+2048,Research & Development,Research Scientist,No,Rare travel,2. 2 yrs,1. Under $3k,3,3,3,2809,2,No,0,0.2640446242503501,Low
+2049,Research & Development,Healthcare Representative,Yes,Frequent travel,4. 6-10 yrs,3. $5-10k,3,3,4,5689,10,No,0,0.2847252294568462,Low
+2051,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,3,3,2001,5,No,0,0.0365659050886528,Low
+2052,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,1. Under $3k,4,3,3,2977,4,No,0,0.0890793647251567,Low
+2053,Research & Development,Laboratory Technician,Yes,Rare travel,3. 3-5 yrs,2. $3-5k,2,4,3,4025,4,No,0,0.8368316149231104,High
+2054,Research & Development,Research Scientist,No,Rare travel,3. 3-5 yrs,2. $3-5k,1,4,1,3785,5,No,0,0.6585548416116096,Medium
+2055,Sales,Sales Executive,Yes,Rare travel,3. 3-5 yrs,4. $10k+,1,4,3,10854,3,Yes,1,0.8719286433064671,High
+2056,Sales,Sales Executive,No,Rare travel,5. 10+ yrs,4. $10k+,4,2,2,12031,20,No,0,0.5486602419586263,Medium
+2057,Research & Development,Manufacturing Director,No,No travel,4. 6-10 yrs,3. $5-10k,1,2,3,9936,9,No,0,0.1132248313094055,Low
+2060,Sales,Sales Representative,No,Rare travel,3. 3-5 yrs,1. Under $3k,3,4,3,2966,4,No,0,0.4406793413964718,Medium
+2061,Research & Development,Laboratory Technician,No,Frequent travel,3. 3-5 yrs,1. Under $3k,4,3,3,2571,5,No,0,0.1887587691589803,Low
+2062,Research & Development,Healthcare Representative,No,Rare travel,4. 6-10 yrs,3. $5-10k,1,4,3,9991,7,No,0,0.1394832675072944,Low
+2064,Research & Development,Manufacturing Director,Yes,Rare travel,4. 6-10 yrs,3. $5-10k,2,2,3,6142,6,No,0,0.4256515807620029,Medium
+2065,Sales,Sales Executive,No,Frequent travel,4. 6-10 yrs,3. $5-10k,2,4,2,5390,9,No,0,0.1925313838194311,Low
+2068,Research & Development,Laboratory Technician,No,Rare travel,3. 3-5 yrs,2. $3-5k,3,2,4,4404,4,No,0,0.3565624876872347,Low

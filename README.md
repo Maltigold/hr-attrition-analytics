@@ -39,6 +39,16 @@ The simpler logistic regression beat gradient boosting, and it's easier to expla
 
 ![What drives attrition](reports/figures/drivers.png)
 
+## Power BI version
+
+The dashboard is also built in **Power BI Desktop**: [`powerbi/HR Attrition Dashboard.pbix`](powerbi/HR%20Attrition%20Dashboard.pbix).
+
+![Power BI dashboard](powerbi/powerbi_screenshot.png)
+
+* Data: `powerbi/hr_attrition_powerbi.csv` (employees with risk scores) and `powerbi/hr_drivers_powerbi.csv` (model odds ratios).
+* DAX measures: `Headcount = COUNTROWS(...)`, `Leavers = SUM(...[Left])`, `Attrition Rate = DIVIDE([Leavers], [Headcount])`, `High Risk Staff` (current staff with a risk score of 0.7 or more) and `Median Income`.
+* Visuals: KPI cards, attrition rate by job role, overtime and tenure, and the model's drivers coloured by whether they raise or lower risk. Clicking any bar cross-filters the whole page.
+
 ## Data cleaning
 
 * Checked for duplicates and missing values (none).
